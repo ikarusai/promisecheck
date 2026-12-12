@@ -1,0 +1,263 @@
+[
+  {
+    "id": "D01",
+    "claims": [
+      {
+        "anchor": "2027-03-12",
+        "type": "date",
+        "support": true
+      }
+    ]
+  },
+  {
+    "id": "D02",
+    "claims": [
+      {
+        "anchor": "print proofs",
+        "type": "feature",
+        "support": true
+      }
+    ]
+  },
+  {
+    "id": "D03",
+    "claims": [
+      {
+        "anchor": "12 copies",
+        "type": "delivery",
+        "support": true
+      }
+    ]
+  },
+  {
+    "id": "D04",
+    "claims": [
+      {
+        "anchor": "Monday",
+        "type": "date",
+        "support": false
+      },
+      {
+        "anchor": "tracking",
+        "type": "feature",
+        "support": false
+      }
+    ]
+  },
+  {
+    "id": "D05",
+    "claims": [
+      {
+        "anchor": "SSO",
+        "type": "feature",
+        "support": false
+      },
+      {
+        "anchor": "audit logs",
+        "type": "feature",
+        "support": false
+      },
+      {
+        "anchor": "Wednesday",
+        "type": "date",
+        "support": false
+      }
+    ]
+  },
+  {
+    "id": "D06",
+    "claims": []
+  },
+  {
+    "id": "D07",
+    "claims": []
+  },
+  {
+    "id": "D08",
+    "claims": [
+      {
+        "anchor": "PDF export",
+        "type": "feature",
+        "support": false
+      }
+    ]
+  },
+  {
+    "id": "D09",
+    "claims": [
+      {
+        "anchor": "PDF export",
+        "type": "feature",
+        "support": false
+      }
+    ]
+  },
+  {
+    "id": "D10",
+    "claims": [
+      {
+        "anchor": "30 copies",
+        "type": "delivery",
+        "support": false
+      },
+      {
+        "anchor": "free shipping",
+        "type": "feature",
+        "support": false
+      }
+    ]
+  },
+  {
+    "id": "D11",
+    "claims": [
+      {
+        "anchor": "2027-03-11",
+        "type": "date",
+        "support": false
+      }
+    ]
+  },
+  {
+    "id": "D12",
+    "claims": [
+      {
+        "anchor": "two business days",
+        "type": "delivery",
+        "support": false
+      }
+    ]
+  },
+  {
+    "id": "D13",
+    "claims": [
+      {
+        "anchor": "Weekend support",
+        "type": "feature",
+        "support": false
+      },
+      {
+        "anchor": "2027-03-12",
+        "type": "date",
+        "support": true
+      }
+    ]
+  },
+  {
+    "id": "D14",
+    "claims": [
+      {
+        "anchor": "Friday",
+        "type": "date",
+        "support": false
+      },
+      {
+        "anchor": "Embossing",
+        "type": "feature",
+        "support": false
+      }
+    ]
+  },
+  {
+    "id": "D15",
+    "claims": [
+      {
+        "anchor": "spare roll",
+        "type": "delivery",
+        "support": false
+      }
+    ]
+  },
+  {
+    "id": "D16",
+    "claims": []
+  },
+  {
+    "id": "D17",
+    "claims": [
+      {
+        "anchor": "tomorrow",
+        "type": "date",
+        "support": false
+      }
+    ]
+  },
+  {
+    "id": "D18",
+    "claims": [
+      {
+        "anchor": "two review rounds",
+        "type": "delivery",
+        "support": false
+      }
+    ]
+  },
+  {
+    "id": "D19",
+    "claims": []
+  },
+  {
+    "id": "D20",
+    "claims": [
+      {
+        "anchor": "bulk import",
+        "type": "feature",
+        "support": false
+      }
+    ]
+  },
+  {
+    "id": "D21",
+    "claims": [
+      {
+        "anchor": "first frost",
+        "type": "date",
+        "support": false
+      }
+    ]
+  },
+  {
+    "id": "D22",
+    "claims": [
+      {
+        "anchor": "18 copies",
+        "type": "delivery",
+        "support": false
+      }
+    ]
+  },
+  {
+    "id": "D23",
+    "claims": [
+      {
+        "anchor": "2027-03-15",
+        "type": "date",
+        "support": false
+      }
+    ]
+  },
+  {
+    "id": "D24",
+    "claims": [
+      {
+        "anchor": "second reviewer",
+        "type": "delivery",
+        "support": false
+      }
+    ]
+  },
+  {
+    "id": "D25",
+    "claims": [
+      {
+        "anchor": "Print proofs",
+        "type": "feature",
+        "support": false
+      },
+      {
+        "anchor": "dust jacket",
+        "type": "feature",
+        "support": false
+      }
+    ]
+  }
+]

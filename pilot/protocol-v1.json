@@ -1,0 +1,11 @@
+{
+  "version": "review-pilot-1",
+  "frozenFrom": "309c10c222dc612e0440c1e64d5c3a0786ae8434",
+  "sha256": {
+    "pilot/tasks.json": "b57738632e22f97c93058275e93377e4c40263dbbb0ba4b77345103a5a436051",
+    "pilot/gold.json": "db0d3a5f30b3eb2a7cc79e530b735a7d1accc4c37e7669395e6a29d828fb482a",
+    "src/pilot.ts": "e5aa05213b0d08c295c7c610a7f8fb9c679669593a814fcf838c6246dce4ee37",
+    "scripts/pilot-score.mjs": "05c7c245b6ce6cb8757e8a5af26c16666948cbc952443d064ce7c9eeda3864d2"
+  },
+  "participantScreenSha256": "a9135517f5fca8d55467590c7ad226afb119582ba52437cb9dc9cf22ca82a026"
+}

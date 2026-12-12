@@ -1,5 +1,7 @@
 # Synthetic benchmark
 
+For detection from unlabelled text, see the separate [25-draft extraction benchmark](raw/README.md).
+
 These 56 cases contain 57 submitted candidates and 59 annotated commitments. They pair small, single-change cases with messier draft fragments, forwarded decisions, Unicode punctuation, two-customer scope changes and deliberately incomplete reviews. Some cases differ in only one field to isolate the effect of a revision, scope, condition or explicit replacement.
 
 Each line of [the blind input set](inputs.jsonl) contains an opaque case ID and the complete request. [The separate answer key](gold.json) records independently authored expected statuses, evidence tuples, reviewed intervals, exact uncovered intervals and commitment spans. The expected findings were defined independently of the checker and are never generated from its output. The flagship additionally checks the narrower suggestion and the reason for the dropped condition.

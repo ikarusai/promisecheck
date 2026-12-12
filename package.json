@@ -17,7 +17,11 @@
     "demo": "python3 scripts/package.py demo",
     "mcp:smoke": "node scripts/mcp-smoke.mjs",
     "package": "npm run build && python3 scripts/package.py build",
-    "package:check": "python3 scripts/package.py check"
+    "package:check": "python3 scripts/package.py check",
+    "benchmark:raw": "node scripts/raw-benchmark.mjs",
+    "test:screen": "node test/browser/review.mjs",
+    "pilot:score": "node scripts/pilot-report.mjs",
+    "benchmark:blind": "node scripts/blind-benchmark.mjs"
   },
   "dependencies": {
     "@modelcontextprotocol/server": "2.5.0",
@@ -28,6 +32,7 @@
     "@modelcontextprotocol/client": "2.5.0",
     "@types/node": "22.20.8",
     "esbuild": "0.28.2",
+    "playwright": "1.66.0",
     "typescript": "5.9.3"
   }
 }

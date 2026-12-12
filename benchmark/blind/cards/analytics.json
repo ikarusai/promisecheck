@@ -1,0 +1,106 @@
+{
+  "schemaVersion": 1,
+  "asOf": "2027-04-07",
+  "scope": {
+    "project": "Reporting migration",
+    "customer": "Cinder Metrics"
+  },
+  "card": {
+    "id": "analytics-decisions",
+    "revision": "1",
+    "reviewedRevision": "1",
+    "reviewedOn": "2027-04-01",
+    "validThrough": "2027-04-30",
+    "sources": [
+      {
+        "id": "s1",
+        "revision": "1",
+        "locator": "Decision log §1",
+        "excerpt": "Your dashboard includes CSV export."
+      },
+      {
+        "id": "s2",
+        "revision": "1",
+        "locator": "Decision log §2",
+        "excerpt": "We will provide three analyst sessions."
+      },
+      {
+        "id": "s3",
+        "revision": "1",
+        "locator": "Decision log §3",
+        "excerpt": "We will hand over the report on 2027-04-16."
+      }
+    ],
+    "approvals": [
+      {
+        "id": "a1",
+        "revision": "1",
+        "scope": {
+          "project": "Reporting migration",
+          "customer": "Cinder Metrics"
+        },
+        "type": "feature",
+        "subject": "data-export",
+        "value": "CSV export",
+        "force": "commitment",
+        "conditions": [],
+        "authority": "Delivery owner",
+        "review": {
+          "by": "Card custodian",
+          "revision": "1",
+          "meaningAndAuthority": "confirmed"
+        },
+        "sourceId": "s1",
+        "sourceRevision": "1",
+        "quote": "Your dashboard includes CSV export.",
+        "supersedes": []
+      },
+      {
+        "id": "a2",
+        "revision": "1",
+        "scope": {
+          "project": "Reporting migration",
+          "customer": "Cinder Metrics"
+        },
+        "type": "delivery",
+        "subject": "analyst-hours",
+        "value": "three analyst sessions",
+        "force": "commitment",
+        "conditions": [],
+        "authority": "Delivery owner",
+        "review": {
+          "by": "Card custodian",
+          "revision": "1",
+          "meaningAndAuthority": "confirmed"
+        },
+        "sourceId": "s2",
+        "sourceRevision": "1",
+        "quote": "We will provide three analyst sessions.",
+        "supersedes": []
+      },
+      {
+        "id": "a3",
+        "revision": "1",
+        "scope": {
+          "project": "Reporting migration",
+          "customer": "Cinder Metrics"
+        },
+        "type": "date",
+        "subject": "report-handoff",
+        "value": "2027-04-16",
+        "force": "commitment",
+        "conditions": [],
+        "authority": "Delivery owner",
+        "review": {
+          "by": "Card custodian",
+          "revision": "1",
+          "meaningAndAuthority": "confirmed"
+        },
+        "sourceId": "s3",
+        "sourceRevision": "1",
+        "quote": "We will hand over the report on 2027-04-16.",
+        "supersedes": []
+      }
+    ]
+  }
+}

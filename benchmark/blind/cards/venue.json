@@ -1,0 +1,106 @@
+{
+  "schemaVersion": 1,
+  "asOf": "2027-04-07",
+  "scope": {
+    "project": "Evening showcase",
+    "customer": "Alcove Assembly"
+  },
+  "card": {
+    "id": "venue-decisions",
+    "revision": "1",
+    "reviewedRevision": "1",
+    "reviewedOn": "2027-04-01",
+    "validThrough": "2027-04-30",
+    "sources": [
+      {
+        "id": "s1",
+        "revision": "1",
+        "locator": "Decision log §1",
+        "excerpt": "Your package includes a lectern light."
+      },
+      {
+        "id": "s2",
+        "revision": "1",
+        "locator": "Decision log §2",
+        "excerpt": "We will supply two stagehands."
+      },
+      {
+        "id": "s3",
+        "revision": "1",
+        "locator": "Decision log §3",
+        "excerpt": "We will share the rigging plan on 2027-04-12."
+      }
+    ],
+    "approvals": [
+      {
+        "id": "a1",
+        "revision": "1",
+        "scope": {
+          "project": "Evening showcase",
+          "customer": "Alcove Assembly"
+        },
+        "type": "feature",
+        "subject": "lectern-light",
+        "value": "lectern light",
+        "force": "commitment",
+        "conditions": [],
+        "authority": "Delivery owner",
+        "review": {
+          "by": "Card custodian",
+          "revision": "1",
+          "meaningAndAuthority": "confirmed"
+        },
+        "sourceId": "s1",
+        "sourceRevision": "1",
+        "quote": "Your package includes a lectern light.",
+        "supersedes": []
+      },
+      {
+        "id": "a2",
+        "revision": "1",
+        "scope": {
+          "project": "Evening showcase",
+          "customer": "Alcove Assembly"
+        },
+        "type": "delivery",
+        "subject": "crew",
+        "value": "two stagehands",
+        "force": "commitment",
+        "conditions": [],
+        "authority": "Delivery owner",
+        "review": {
+          "by": "Card custodian",
+          "revision": "1",
+          "meaningAndAuthority": "confirmed"
+        },
+        "sourceId": "s2",
+        "sourceRevision": "1",
+        "quote": "We will supply two stagehands.",
+        "supersedes": []
+      },
+      {
+        "id": "a3",
+        "revision": "1",
+        "scope": {
+          "project": "Evening showcase",
+          "customer": "Alcove Assembly"
+        },
+        "type": "date",
+        "subject": "rigging-handoff",
+        "value": "2027-04-12",
+        "force": "commitment",
+        "conditions": [],
+        "authority": "Delivery owner",
+        "review": {
+          "by": "Card custodian",
+          "revision": "1",
+          "meaningAndAuthority": "confirmed"
+        },
+        "sourceId": "s3",
+        "sourceRevision": "1",
+        "quote": "We will share the rigging plan on 2027-04-12.",
+        "supersedes": []
+      }
+    ]
+  }
+}
