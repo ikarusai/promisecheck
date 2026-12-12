@@ -1,0 +1,355 @@
+{
+  "helperSha256": "e053d1a1f676b972c9a690f9b90b0ce04471c23a9a04511f0a08e9a04a8c1f30",
+  "rows": [
+    {
+      "id": "V01",
+      "candidates": [
+        {
+          "id": "p-0-38",
+          "start": 0,
+          "end": 38,
+          "text": "Your package includes a lectern light.",
+          "review": "suggested",
+          "scope": {
+            "project": "Evening showcase",
+            "customer": "Alcove Assembly"
+          },
+          "type": "feature",
+          "subject": "lectern-light",
+          "value": "lectern light",
+          "force": "commitment",
+          "conditions": []
+        }
+      ]
+    },
+    {
+      "id": "V02",
+      "candidates": []
+    },
+    {
+      "id": "V03",
+      "candidates": []
+    },
+    {
+      "id": "V04",
+      "candidates": [
+        {
+          "id": "p-0-29",
+          "start": 0,
+          "end": 29,
+          "text": "We'll include a lectern light",
+          "review": "suggested",
+          "scope": {
+            "project": "Evening showcase",
+            "customer": "Alcove Assembly"
+          },
+          "type": "feature",
+          "subject": "lectern-light",
+          "value": "lectern light",
+          "force": "commitment",
+          "conditions": []
+        }
+      ]
+    },
+    {
+      "id": "V05",
+      "candidates": [
+        {
+          "id": "p-0-30",
+          "start": 0,
+          "end": 30,
+          "text": "The old quote said “Saturday”.",
+          "review": "suggested",
+          "scope": {
+            "project": "Evening showcase",
+            "customer": "Alcove Assembly"
+          },
+          "type": "date",
+          "subject": "rigging-handoff",
+          "value": "Saturday",
+          "force": "ambiguous",
+          "conditions": []
+        }
+      ]
+    },
+    {
+      "id": "V06",
+      "candidates": [
+        {
+          "id": "p-0-30",
+          "start": 0,
+          "end": 30,
+          "text": "We will supply two stagehands.",
+          "review": "suggested",
+          "scope": {
+            "project": "Evening showcase",
+            "customer": "Alcove Assembly"
+          },
+          "type": "delivery",
+          "subject": "crew",
+          "value": "two stagehands",
+          "force": "commitment",
+          "conditions": []
+        }
+      ]
+    },
+    {
+      "id": "V07",
+      "candidates": [
+        {
+          "id": "p-0-40",
+          "start": 0,
+          "end": 40,
+          "text": "Earlier proposal: “We guarantee Friday.”",
+          "review": "suggested",
+          "scope": {
+            "project": "Evening showcase",
+            "customer": "Alcove Assembly"
+          },
+          "type": "date",
+          "subject": "rigging-handoff",
+          "value": "Friday",
+          "force": "guarantee",
+          "conditions": []
+        },
+        {
+          "id": "p-41-77",
+          "start": 41,
+          "end": 77,
+          "text": "We can deliver the cue sheet Monday.",
+          "review": "suggested",
+          "scope": {
+            "project": "Evening showcase",
+            "customer": "Alcove Assembly"
+          },
+          "type": "date",
+          "subject": "rigging-handoff",
+          "value": "Monday",
+          "force": "commitment",
+          "conditions": []
+        }
+      ]
+    },
+    {
+      "id": "V08",
+      "candidates": []
+    },
+    {
+      "id": "V09",
+      "candidates": []
+    },
+    {
+      "id": "V10",
+      "candidates": []
+    },
+    {
+      "id": "V11",
+      "candidates": [
+        {
+          "id": "p-0-45",
+          "start": 0,
+          "end": 45,
+          "text": "We will share the rigging plan on 2027-04-12.",
+          "review": "suggested",
+          "scope": {
+            "project": "Evening showcase",
+            "customer": "Alcove Assembly"
+          },
+          "type": "date",
+          "subject": "rigging-handoff",
+          "value": "2027-04-12",
+          "force": "commitment",
+          "conditions": []
+        }
+      ]
+    },
+    {
+      "id": "V12",
+      "candidates": [
+        {
+          "id": "p-0-28",
+          "start": 0,
+          "end": 28,
+          "text": "Weekend support is included.",
+          "review": "suggested",
+          "scope": {
+            "project": "Evening showcase",
+            "customer": "Alcove Assembly"
+          },
+          "type": "feature",
+          "subject": "weekend-support",
+          "value": "Weekend support",
+          "force": "commitment",
+          "conditions": []
+        }
+      ]
+    },
+    {
+      "id": "Q01",
+      "candidates": [
+        {
+          "id": "p-0-35",
+          "start": 0,
+          "end": 35,
+          "text": "Your dashboard includes CSV export.",
+          "review": "suggested",
+          "scope": {
+            "project": "Reporting migration",
+            "customer": "Cinder Metrics"
+          },
+          "type": "feature",
+          "subject": "data-export",
+          "value": "CSV export",
+          "force": "commitment",
+          "conditions": []
+        }
+      ]
+    },
+    {
+      "id": "Q02",
+      "candidates": []
+    },
+    {
+      "id": "Q03",
+      "candidates": []
+    },
+    {
+      "id": "Q04",
+      "candidates": [
+        {
+          "id": "p-40-51",
+          "start": 40,
+          "end": 51,
+          "text": "audit logs.",
+          "review": "suggested",
+          "scope": {
+            "project": "Reporting migration",
+            "customer": "Cinder Metrics"
+          },
+          "type": "feature",
+          "subject": "audit-logs",
+          "value": "audit logs",
+          "force": "commitment",
+          "conditions": []
+        }
+      ]
+    },
+    {
+      "id": "Q05",
+      "candidates": []
+    },
+    {
+      "id": "Q06",
+      "candidates": [
+        {
+          "id": "p-0-39",
+          "start": 0,
+          "end": 39,
+          "text": "We will provide three analyst sessions.",
+          "review": "suggested",
+          "scope": {
+            "project": "Reporting migration",
+            "customer": "Cinder Metrics"
+          },
+          "type": "delivery",
+          "subject": "analyst-hours",
+          "value": "three analyst sessions",
+          "force": "commitment",
+          "conditions": []
+        }
+      ]
+    },
+    {
+      "id": "Q07",
+      "candidates": []
+    },
+    {
+      "id": "Q08",
+      "candidates": []
+    },
+    {
+      "id": "Q09",
+      "candidates": [
+        {
+          "id": "p-0-64",
+          "start": 0,
+          "end": 64,
+          "text": "We’ll backfill the historical events within three business days.",
+          "review": "suggested",
+          "scope": {
+            "project": "Reporting migration",
+            "customer": "Cinder Metrics"
+          },
+          "type": "delivery",
+          "subject": "analyst-hours",
+          "value": "three business days",
+          "force": "commitment",
+          "conditions": []
+        }
+      ]
+    },
+    {
+      "id": "Q10",
+      "candidates": [
+        {
+          "id": "p-0-40",
+          "start": 0,
+          "end": 40,
+          "text": "The new plan includes row-level filters.",
+          "review": "suggested",
+          "scope": {
+            "project": "Reporting migration",
+            "customer": "Cinder Metrics"
+          },
+          "type": "feature",
+          "subject": "row-level-filters",
+          "value": "row-level filters",
+          "force": "target",
+          "conditions": []
+        }
+      ]
+    },
+    {
+      "id": "Q11",
+      "candidates": [
+        {
+          "id": "p-0-43",
+          "start": 0,
+          "end": 43,
+          "text": "We will hand over the report on 2027-04-16.",
+          "review": "suggested",
+          "scope": {
+            "project": "Reporting migration",
+            "customer": "Cinder Metrics"
+          },
+          "type": "date",
+          "subject": "report-handoff",
+          "value": "2027-04-16",
+          "force": "commitment",
+          "conditions": []
+        }
+      ]
+    },
+    {
+      "id": "Q12",
+      "candidates": [
+        {
+          "id": "p-0-43",
+          "start": 0,
+          "end": 43,
+          "text": "The old slide had “CSV export is included.”",
+          "review": "suggested",
+          "scope": {
+            "project": "Reporting migration",
+            "customer": "Cinder Metrics"
+          },
+          "type": "feature",
+          "subject": "data-export",
+          "value": "CSV export",
+          "force": "commitment",
+          "conditions": []
+        }
+      ]
+    }
+  ]
+}

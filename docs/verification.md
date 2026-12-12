@@ -1,6 +1,29 @@
 # Verification record
 
+## Reviewer readiness revision
+
+On December 12, 2026, `npm ci`, `npm run lint`, `npm run typecheck` and all **97** automated tests passed. The offline browser test opened the packaged HTML, verified the explanation on the initial screen and downloaded a complete, positive 31/31-character review. Its promise-discovery status was still `unverified`. The pilot export retained an explicitly marked interruption and the clock continued running. `npm run mcp:smoke`, `npm run demo`, `npm run package` and `npm run package:check` passed. The extracted helpers ran separately from each skill ZIP.
+
+| Check | Observed result |
+| --- | --- |
+| `npm run benchmark` | All 57 supplied findings still matched. Eight of 59 commitments lacked a valid reviewed finding. |
+| `npm run benchmark:raw` | 28/28 annotated promises matched on the known regression set, including the six previous misses. |
+| `npm run benchmark:blind` | 24 fresh event and analytics updates. Previous raw recall 11/25 and precision 11/15. Revised raw recall 17/25 and precision 17/20. Before review, zero supported findings. After simulated confirmation, six supported and zero false supports. Actual post-human-review metrics are unmeasured. [Results and errors](../benchmark/blind/README.md) |
+| `PROMISECHECK_BROWSER_CHANNEL=chrome npm run test:screen` | The initial screen, 100% report export, review actions, draft edits, pilot flags, interruptions, downloads and narrow layout passed without HTTP requests. |
+| `npm run pilot:score -- P1-file P2-file P3-file` | Scoring was exercised with disposable test fixtures. No participant results are recorded. Per-person trial flags and full elapsed times, including interruptions, are retained. [Frozen protocol](../pilot/protocol-v1.json) |
+
+| File | SHA-256 |
+| --- | --- |
+| Participant HTML | `a9135517f5fca8d55467590c7ad226afb119582ba52437cb9dc9cf22ca82a026` |
+| Shared helper | `1205e0819343c54ff1a6ef4eb5374e8e9f773e26f8b89307d708e3b78c90d31c` |
+| ChatGPT ZIP | `fb6bc5078db3f4e63a803aac0abc36f58a79165edf8361a2d35d014eecf4044d` |
+| Claude ZIP | `073d3ea0bef75fc8bf1ece37dec914678d032197b8e9a47cd21ce8775d84baa5` |
+
+The ChatGPT result below verifies the earlier package through one explicit invocation path. The current revision has local package and browser checks. Claude hosted installation, invocation and output remain unverified. The participant protocol and the technical suite use synthetic data throughout.
+
 ## Paste-and-review revision
+
+The following observations and digests apply to [309c10c](https://github.com/ikarusai/promisecheck/commit/309c10c222dc612e0440c1e64d5c3a0786ae8434).
 
 Verified on December 12, 2026. The browser screen, both skill wrappers and the CLI use the same deterministic evidence checker. The proposal step starts from raw text. Its suggestions carry zero claim coverage until a person confirms their meaning.
 

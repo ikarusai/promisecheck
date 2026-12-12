@@ -38,6 +38,7 @@ try {
       [start, end],
     );
   await page.goto(url);
+  assert.ok(await page.locator("#subtitle").isVisible());
   assert.match(
     await page.locator("#subtitle").textContent(),
     /fully reviewed text can contain a missed promise/,
@@ -127,6 +128,7 @@ try {
     const p = words.indexOf("\n") + 1;
     await choose(p, p + 3);
     await b("Flag selected phrase").click();
+    if (i === 1) await b("Mark an interruption").click();
     await b("Finish task").click();
   }
   const download = page.waitForEvent("download");
@@ -135,7 +137,10 @@ try {
   await (await download).saveAs(file);
   const sheet = JSON.parse(await readFile(file, "utf8"));
   assert.equal(sheet.participant, "P1");
+  assert.equal(sheet.promiseDiscovery, "unverified");
+  assert.equal(sheet.measure, "explicit-risk-flags-and-elapsed-time");
   assert.equal(sheet.trials.length, 4);
+  assert.equal(sheet.trials[1].interrupted, true);
   assert.ok(sheet.trials.every((t) => t.elapsedMs > 0 && t.marks.length === 1));
   await b("Return to workspace").click();
   assert.equal(await draft.inputValue(), "Hello there.");

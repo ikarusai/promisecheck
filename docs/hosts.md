@@ -21,7 +21,7 @@ npm run package:check
 
 The packager uses an explicit file list. The check validates the ZIP manifest and metadata, compares each payload with its source, extracts into an empty temporary directory and runs each bundled helper on the flagship request, an empty-candidate request and the raw suggestion command. Each archive contains the same standalone `review.html` tested in the browser. After changing the input contract, copy the newly generated `dist/request-v1.json` to `schema/request-v1.json` and rebuild.
 
-For a host acceptance check, upload the ZIP into your own enabled environment and invoke PromiseCheck on the packaged synthetic example. Confirm that the helper actually executed and showed two distinct findings and both uncovered spans. Then try a suggested-only candidate and a fresh conversation with no card. Host scans, activation and execution are separate from archive tests. See the [per-host installation, invocation and output record](verification.md#paste-and-review-revision).
+For a host acceptance check, upload the ZIP into your own enabled environment and invoke PromiseCheck on the packaged synthetic example. Confirm that the helper actually executed and showed two distinct findings and both uncovered spans. Then try a suggested-only candidate and a fresh conversation with no card. Host scans, activation and execution are separate from archive tests. The earlier ChatGPT bundle was verified through one explicit invocation path. Claude’s hosted route required sign-in. The reviewer-readiness bundles have local archive and execution checks. [Per-host verification by revision](verification.md)
 
 ## Local MCP
 

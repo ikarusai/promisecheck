@@ -353,7 +353,9 @@ function renderQueue(report: Report) {
   ).length;
   get("queue-summary").textContent = !s.draft
     ? "Suggestions start with your draft."
-    : `${count} sentence${count === 1 ? "" : "s"} still need${count === 1 ? "s" : ""} review. Confirm each interpretation to check it against the card.`;
+    : count === 0
+      ? "The queue is empty. Reviewed text can still contain another promise."
+      : `${count} sentence${count === 1 ? "" : "s"} still need${count === 1 ? "s" : ""} review. Confirm each interpretation to check it against the card.`;
   const names = { pending: "Suggestions", confirmed: "Findings", dismissed: "Dismissed" };
   for (const t of ["pending", "confirmed", "dismissed"] as const) {
     const b = get(`tab-${t}`);
@@ -832,6 +834,8 @@ function renderPilot() {
         () =>
           download(`promisecheck-${rawStudy ? "raw-" : ""}${participant}.json`, {
             version: rawStudy ? rawTimingVersion : pilotVersion,
+            measure: "explicit-risk-flags-and-elapsed-time",
+            promiseDiscovery: "unverified",
             participant,
             trials: results,
           }),
@@ -878,6 +882,12 @@ function renderPilot() {
       "Select a risky phrase in the draft and add it to your flags. Finish when you would be ready to respond.",
       "small",
     ),
+    interrupted
+      ? node("span", "Interruption recorded. Timing continues.", "small")
+      : btn("Mark an interruption", () => {
+          interrupted = true;
+          renderPilot();
+        }),
     btn("Exit pilot", () => {
       const body = node("div");
       body.append(
@@ -944,5 +954,6 @@ function renderPilot() {
 }
 document.addEventListener("visibilitychange", () => {
   if (document.hidden && pilotSession) interrupted = true;
+  else if (pilotSession && interrupted) renderPilot();
 });
 refresh();

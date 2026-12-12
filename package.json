@@ -20,7 +20,8 @@
     "package:check": "python3 scripts/package.py check",
     "benchmark:raw": "node scripts/raw-benchmark.mjs",
     "test:screen": "node test/browser/review.mjs",
-    "pilot:score": "node scripts/pilot-score.mjs"
+    "pilot:score": "node scripts/pilot-report.mjs",
+    "benchmark:blind": "node scripts/blind-benchmark.mjs"
   },
   "dependencies": {
     "@modelcontextprotocol/server": "2.5.0",

@@ -13,7 +13,7 @@ The sample loads a two-line update and its reusable approval card. Read the high
 | We guarantee Friday | Conditional | The card targets Friday, subject to QA. Review that narrower wording. |
 | SSO | Changed or new | Ask for a scoped SSO approval. |
 
-Mark the greeting **Reviewed, no promise in remaining text**. Expand **Exact coverage record** to see the literal gaps. Change Friday to Monday and both interpretations in the edited sentence reopen. A zero count in the sentence queue still leaves the reviewer responsible for the draft.
+Mark the greeting **Reviewed, no promise in remaining text**. Expand **Exact coverage record** to see the literal gaps. Change Friday to Monday and both interpretations in the edited sentence reopen. Even 100% reviewed text can contain a missed promise. **Download review** preserves that distinction alongside the findings.
 
 ## Review your own draft
 
@@ -42,7 +42,9 @@ The CLI, both packaged helpers and the local MCP tool use the same TypeScript ch
 
 ## Benchmark
 
-Starting from **25 raw drafts**, the local proposer found 22 of 28 annotated promises, missed six and produced two extra suggestions. The checker returned zero false support even when every suggestion was confirmed in a simulation. [Raw inputs, misses and scoring](benchmark/raw/README.md)
+On **24 held-out drafts** from event production and analytics services, the revised proposer found 17 of 25 promises (68% recall) and 17 of its 20 suggestions matched (85% precision). The previous helper found 11 of 25 with 11 matches in 15 suggestions. Eight promises were missed by the revised rules. There was zero false support before review and under simulated confirmation. Actual post-human-review outcomes are unmeasured. [Blind inputs, errors and method](benchmark/blind/README.md)
+
+The six misses from the original 25-draft extraction benchmark are now explicit regression tests. The revised rules match all 28 annotations on that known set. [Regression results and original scores](benchmark/raw/README.md)
 
 On the earlier supplied-candidate set, the checker matched 57 of 57 expected findings and citation sets. **Eight of 59 annotated commitments had no valid reviewed finding.** The checker reported gaps containing all eight. It did not identify those promises from the draft. [Original benchmark and plain-prompt comparison](benchmark/README.md)
 
@@ -59,6 +61,7 @@ npm run typecheck
 npm test
 npm run benchmark
 npm run benchmark:raw
+npm run benchmark:blind
 npm run mcp:smoke
 npm run package
 npm run package:check
