@@ -4,7 +4,7 @@ Can people who regularly send client updates catch more risky promises with Prom
 
 ## Organizer
 
-Choose three volunteers who regularly write client updates. Give each person a different code, **P1**, **P2** or **P3**, the same copy of `promisecheck-review.html` and the participant instructions below. The file is in the repository’s `packages` directory and both extracted skills include it as `review.html`. It runs by double-clicking it in a recent browser, even offline. Participants need no developer tools or account.
+Choose three volunteers who regularly write client updates. Give each person a different code, **P1**, **P2** or **P3**, the same copy of `promisecheck-review.html` and the participant instructions below. For a ready-to-open copy, download the ZIP and extract `promisecheck/review.html`. Both skill ZIPs include the same screen. A repository checkout also contains it at `packages/promisecheck-review.html`. It runs by double-clicking it in a recent browser, even offline. Participants need no developer tools or account. [Download the pilot screen in a ZIP](../packages/promisecheck-chatgpt.zip?raw=true)
 
 Participation is voluntary. Explain who will see the results and agree how each person can return one anonymous file privately. The organizer keeps the three files locally, outside the repository. The page records the assigned code, task, method, elapsed time, positions of explicitly flagged text and whether the tab was hidden. It collects no names, contact details or workplace drafts. Closing or reloading the page clears the session. Only an explicit download saves a result.
 

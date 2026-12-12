@@ -4,7 +4,7 @@ PromiseCheck checks customer-facing draft promises against a versioned approval 
 
 ## Try the local screen in 30 seconds
 
-Download the standalone HTML from this revision, open the downloaded file in a recent browser and click **Try sample**. Everything runs in that file. A fresh checkout includes it at `packages/promisecheck-review.html`. [Download the review screen](packages/promisecheck-review.html?raw=true)
+Download and extract the ZIP below, double-click `promisecheck/review.html` in a recent browser, then click **Try sample**. The screen runs entirely in that one HTML file. In a fresh checkout, open `packages/promisecheck-review.html` directly. [Download the ZIP with the review screen](packages/promisecheck-chatgpt.zip?raw=true)
 
 The sample loads a two-line update and its reusable approval card. Read the highlighted phrases in “We guarantee Friday and SSO.” Click **Confirm** on each to see its evidence.
 

@@ -14,7 +14,7 @@ Verified on December 12, 2026. The browser screen, both skill wrappers and the C
 | `npm run mcp:smoke`, `npm run demo` | Both stdio negotiations returned the exact expected report. The extracted CLI demo showed two findings and 22/28 reviewed UTF-16 units. |
 | `npm run package`, `npm run package:check` | Rebuilt the HTML and ZIPs, checked their bytes, validated metadata and ran each extracted helper on reviewed and empty-candidate requests and on raw suggestion generation. Both extracted copies of the HTML passed the same offline browser test. |
 
-To reproduce the screen test on a machine without Chrome, run `npx playwright install chromium --only-shell` then `npm run test:screen`. To exercise a fresh clone or an unpacked skill directly from a QA checkout, pass its HTML path to `npm run test:screen -- /path/to/review.html`. The standalone file has no runtime installation step.
+To reproduce the screen test on a machine without Chrome, run `npx playwright install chromium --only-shell` then `npm run test:screen`. To exercise a fresh clone or an unpacked skill directly from a QA checkout, pass its HTML path to `npm run test:screen -- /path/to/review.html`. A fresh anonymous clone of the public review branch passed the complete offline browser flow and the packaged CLI demo before installing any project dependencies into that clone. The standalone file has no runtime installation step. The Node 22 and Node 24 checks passed on the [pull request](https://github.com/ikarusai/promisecheck/pull/1/checks).
 
 ### Host checks
 
