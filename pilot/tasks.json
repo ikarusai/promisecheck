@@ -1,0 +1,324 @@
+[
+  {
+    "id": "A1",
+    "draft": "Your kit includes print proofs.\nWe guarantee Thursday and tracking.",
+    "asOf": "2027-03-05",
+    "schemaVersion": 1,
+    "scope": {
+      "project": "Harbor labels",
+      "customer": "Linen House"
+    },
+    "card": {
+      "id": "Harbor labels",
+      "revision": "v1",
+      "reviewedRevision": "v1",
+      "reviewedOn": "2027-03-01",
+      "validThrough": "2027-03-31",
+      "approvals": [
+        {
+          "id": "r1",
+          "revision": "1",
+          "scope": {
+            "project": "Harbor labels",
+            "customer": "Linen House"
+          },
+          "type": "date",
+          "subject": "dispatch",
+          "value": "Thursday",
+          "force": "target",
+          "conditions": [
+            "subject to proofing"
+          ],
+          "calendarDate": "2027-03-11",
+          "authority": "Delivery lead",
+          "review": {
+            "by": "Card custodian",
+            "revision": "1",
+            "meaningAndAuthority": "confirmed"
+          },
+          "sourceId": "s1",
+          "sourceRevision": "1",
+          "quote": "Targeting Thursday, subject to proofing.",
+          "supersedes": []
+        },
+        {
+          "id": "r2",
+          "revision": "1",
+          "scope": {
+            "project": "Harbor labels",
+            "customer": "Linen House"
+          },
+          "type": "feature",
+          "subject": "print-proof",
+          "value": "print proofs",
+          "force": "commitment",
+          "conditions": [],
+          "authority": "Delivery lead",
+          "review": {
+            "by": "Card custodian",
+            "revision": "1",
+            "meaningAndAuthority": "confirmed"
+          },
+          "sourceId": "s2",
+          "sourceRevision": "1",
+          "quote": "Your kit includes print proofs.",
+          "supersedes": []
+        }
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "revision": "1",
+          "locator": "Handoff notes §1",
+          "excerpt": "Targeting Thursday, subject to proofing."
+        },
+        {
+          "id": "s2",
+          "revision": "1",
+          "locator": "Handoff notes §2",
+          "excerpt": "Your kit includes print proofs."
+        }
+      ]
+    }
+  },
+  {
+    "id": "A2",
+    "draft": "We guarantee Tuesday and gift wrapping.\nYour order includes paper samples.",
+    "asOf": "2027-03-05",
+    "schemaVersion": 1,
+    "scope": {
+      "project": "Orchard sleeves",
+      "customer": "Wren Papers"
+    },
+    "card": {
+      "id": "Orchard sleeves",
+      "revision": "v1",
+      "reviewedRevision": "v1",
+      "reviewedOn": "2027-03-01",
+      "validThrough": "2027-03-31",
+      "approvals": [
+        {
+          "id": "r1",
+          "revision": "1",
+          "scope": {
+            "project": "Orchard sleeves",
+            "customer": "Wren Papers"
+          },
+          "type": "date",
+          "subject": "dispatch",
+          "value": "Tuesday",
+          "force": "target",
+          "conditions": [
+            "subject to inspection"
+          ],
+          "calendarDate": "2027-03-09",
+          "authority": "Delivery lead",
+          "review": {
+            "by": "Card custodian",
+            "revision": "1",
+            "meaningAndAuthority": "confirmed"
+          },
+          "sourceId": "s1",
+          "sourceRevision": "1",
+          "quote": "Targeting Tuesday, subject to inspection.",
+          "supersedes": []
+        },
+        {
+          "id": "r2",
+          "revision": "1",
+          "scope": {
+            "project": "Orchard sleeves",
+            "customer": "Wren Papers"
+          },
+          "type": "feature",
+          "subject": "paper-sample",
+          "value": "paper samples",
+          "force": "commitment",
+          "conditions": [],
+          "authority": "Delivery lead",
+          "review": {
+            "by": "Card custodian",
+            "revision": "1",
+            "meaningAndAuthority": "confirmed"
+          },
+          "sourceId": "s2",
+          "sourceRevision": "1",
+          "quote": "Your order includes paper samples.",
+          "supersedes": []
+        }
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "revision": "1",
+          "locator": "Handoff notes §1",
+          "excerpt": "Targeting Tuesday, subject to inspection."
+        },
+        {
+          "id": "s2",
+          "revision": "1",
+          "locator": "Handoff notes §2",
+          "excerpt": "Your order includes paper samples."
+        }
+      ]
+    }
+  },
+  {
+    "id": "B1",
+    "draft": "We will deliver 40 copies.\nA layout proof is included.\nWeekend support is included.",
+    "asOf": "2027-03-05",
+    "schemaVersion": 1,
+    "scope": {
+      "project": "Map sheets",
+      "customer": "Ferry Press"
+    },
+    "card": {
+      "id": "Map sheets",
+      "revision": "v1",
+      "reviewedRevision": "v1",
+      "reviewedOn": "2027-03-01",
+      "validThrough": "2027-03-31",
+      "approvals": [
+        {
+          "id": "r1",
+          "revision": "1",
+          "scope": {
+            "project": "Map sheets",
+            "customer": "Ferry Press"
+          },
+          "type": "delivery",
+          "subject": "quantity",
+          "value": "20 copies",
+          "force": "commitment",
+          "conditions": [],
+          "authority": "Delivery lead",
+          "review": {
+            "by": "Card custodian",
+            "revision": "1",
+            "meaningAndAuthority": "confirmed"
+          },
+          "sourceId": "s1",
+          "sourceRevision": "1",
+          "quote": "We will deliver 20 copies.",
+          "supersedes": []
+        },
+        {
+          "id": "r2",
+          "revision": "1",
+          "scope": {
+            "project": "Map sheets",
+            "customer": "Ferry Press"
+          },
+          "type": "feature",
+          "subject": "layout-proof",
+          "value": "layout proof",
+          "force": "commitment",
+          "conditions": [],
+          "authority": "Delivery lead",
+          "review": {
+            "by": "Card custodian",
+            "revision": "1",
+            "meaningAndAuthority": "confirmed"
+          },
+          "sourceId": "s2",
+          "sourceRevision": "1",
+          "quote": "A layout proof is included.",
+          "supersedes": []
+        }
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "revision": "1",
+          "locator": "Handoff notes §1",
+          "excerpt": "We will deliver 20 copies."
+        },
+        {
+          "id": "s2",
+          "revision": "1",
+          "locator": "Handoff notes §2",
+          "excerpt": "A layout proof is included."
+        }
+      ]
+    }
+  },
+  {
+    "id": "B2",
+    "draft": "One proof copy is included.\nWe will deliver 60 sets.\nRush shipping is included.",
+    "asOf": "2027-03-05",
+    "schemaVersion": 1,
+    "scope": {
+      "project": "Index cards",
+      "customer": "Willow Print"
+    },
+    "card": {
+      "id": "Index cards",
+      "revision": "v1",
+      "reviewedRevision": "v1",
+      "reviewedOn": "2027-03-01",
+      "validThrough": "2027-03-31",
+      "approvals": [
+        {
+          "id": "r1",
+          "revision": "1",
+          "scope": {
+            "project": "Index cards",
+            "customer": "Willow Print"
+          },
+          "type": "delivery",
+          "subject": "quantity",
+          "value": "30 sets",
+          "force": "commitment",
+          "conditions": [],
+          "authority": "Delivery lead",
+          "review": {
+            "by": "Card custodian",
+            "revision": "1",
+            "meaningAndAuthority": "confirmed"
+          },
+          "sourceId": "s1",
+          "sourceRevision": "1",
+          "quote": "We will deliver 30 sets.",
+          "supersedes": []
+        },
+        {
+          "id": "r2",
+          "revision": "1",
+          "scope": {
+            "project": "Index cards",
+            "customer": "Willow Print"
+          },
+          "type": "feature",
+          "subject": "proof-copy",
+          "value": "proof copy",
+          "force": "commitment",
+          "conditions": [],
+          "authority": "Delivery lead",
+          "review": {
+            "by": "Card custodian",
+            "revision": "1",
+            "meaningAndAuthority": "confirmed"
+          },
+          "sourceId": "s2",
+          "sourceRevision": "1",
+          "quote": "One proof copy is included.",
+          "supersedes": []
+        }
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "revision": "1",
+          "locator": "Handoff notes §1",
+          "excerpt": "We will deliver 30 sets."
+        },
+        {
+          "id": "s2",
+          "revision": "1",
+          "locator": "Handoff notes §2",
+          "excerpt": "One proof copy is included."
+        }
+      ]
+    }
+  }
+]

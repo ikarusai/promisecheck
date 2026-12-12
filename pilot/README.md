@@ -1,0 +1,37 @@
+# Three-person self-run pilot
+
+Can people who regularly send client updates catch more risky promises with PromiseCheck in the time they normally spend reviewing an update? This pilot compares two review methods for each person. The kit contains synthetic tasks and a scorer. No participant results have been collected.
+
+## Organizer
+
+Choose three volunteers who regularly write client updates. Give each person a different code, **P1**, **P2** or **P3**, the same copy of `promisecheck-review.html` and the participant instructions below. The file is in the repository’s `packages` directory and both extracted skills include it as `review.html`. It runs by double-clicking it in a recent browser, even offline. Participants need no developer tools or account.
+
+Participation is voluntary. Explain who will see the results and agree how each person can return one anonymous file privately. The organizer keeps the three files locally, outside the repository. The page records the assigned code, task, method, elapsed time, positions of explicitly flagged text and whether the tab was hidden. It collects no names, contact details or workplace drafts. Closing or reloading the page clears the session. Only an explicit download saves a result.
+
+## Participant instructions
+
+1. Open the HTML file directly. Choose **Reviewer pilot**, select your assigned code and click **Begin pilot**. Go straight to the pilot on your first visit. Leave the sample, source code and answer key until you finish.
+2. Set aside one uninterrupted sitting for four short synthetic updates. Each includes its draft and decision card. **Start timed task** reveals the materials and starts that task’s clock. You can pause between tasks.
+3. For **Usual review**, read the draft and card the way you normally would. For **Assisted review**, the screen also shows the suggestion queue and sentence review. Confirm, correct or dismiss suggestions as you see fit. In either method, ask which specific promise you would change or clarify before sending.
+4. Select the smallest phrase in the draft that identifies each such promise, then choose **Flag selected phrase**. Record one promise per flag. You may remove a flag. Seeing, confirming or dismissing a suggestion does not record a risk flag.
+5. Click **Finish task** as soon as your review is complete, including when you have no flags. Keep the tab visible while the clock runs. When all four tasks are complete, choose **Download pilot result** and return that file to the organizer as agreed. Stop at any point if you prefer.
+
+## Comparing the results
+
+The four drafts form two matched pairs. Each person reviews one variant of each pair with each method and never sees a draft twice. Each draft has both current approved wording and risks to clarify. The assisted queue and sentence coverage are hidden during usual review. Both arms use the same draft selection, card evidence and recording controls. P1 starts with usual review. P2 and P3 start assisted, with P3 seeing the pairs in reverse order. Task content and the scoring key are separate.
+
+From the repository, using Node 22 or later, run the following with the paths to the three downloaded files.
+
+```sh
+npm ci
+npm run build
+npm run pilot:score -- /path/to/promisecheck-P1.json /path/to/promisecheck-P2.json /path/to/promisecheck-P3.json
+```
+
+For each participant the scorer reports the number caught out of four risks per method, false flags and the total milliseconds across the two tasks in each method. A flag earns one catch if it contains exactly one previously uncredited risk anchor. An unrecognized, duplicate or multi-risk flag counts as a false flag. The comparison succeeds for a participant when they caught **strictly more risks** with assistance and spent **no more time** across their assisted tasks. Hidden-tab interruptions keep the recorded counts and times but exclude that participant from the joint criterion. Record other interruptions separately and disclose them with the results.
+
+Report each person’s two scores and times, the number meeting the criterion and the number with eligible timing. With three people and two tasks per method, a ceiling effect, practice, reading speed or the order imbalance can affect the result. A tied catch count does not establish improvement. There is no measured portfolio outcome until people return actual results.
+
+## Optional timing for the 25 raw drafts
+
+Run this after the four-task comparison if you also want human review times for the extraction benchmark. Each participant begins a separate session with their original code, expands **Time the 25-draft benchmark** and chooses **Start raw-draft timing**. Use the same flagging and timing procedure. P1 gets nine drafts, P2 and P3 get eight each. Each of the 25 drafts is timed once. Return the separate `promisecheck-raw-P1.json`, `promisecheck-raw-P2.json` and `promisecheck-raw-P3.json` files. Score the three raw files together using the same command with their actual paths. It reports individual durations, eligible count and the median uninterrupted human review time. The matched pilot measures the two-method comparison. This optional run measures assisted review duration on a different set. [Raw-draft benchmark](../benchmark/raw/README.md)

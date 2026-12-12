@@ -22,8 +22,13 @@ jobs:
       - run: npm run typecheck
       - run: npm test
       - run: npm run benchmark
+      - run: npm run benchmark:raw
       - run: npm run mcp:smoke
       - run: npm run package:check
       - run: npm run package
       - run: git diff --exit-code -- packages schema
+      - if: matrix.node == 24
+        run: npx playwright install --with-deps chromium --only-shell
+      - if: matrix.node == 24
+        run: npm run test:screen
       - run: npm run demo

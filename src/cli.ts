@@ -2,6 +2,7 @@ import { stdin, stdout, stderr } from "node:process";
 import { check } from "./check.js";
 import type { Report } from "./check.js";
 import { MAX_BYTES } from "./schema.js";
+import { proposalRequest } from "./propose.js";
 
 // JSON quoting keeps line breaks and terminal control bytes inert in the text view.
 function quote(value: unknown): string {
@@ -49,12 +50,12 @@ async function main() {
   const args = process.argv.slice(2);
   if (args.length === 1 && args[0] === "--help") {
     stdout.write(
-      "Usage: node check.mjs [--json] < request.json\nExit 0: report generated. Exit 2: invalid input or invocation.\n",
+      "Usage: node check.mjs [--json | --suggest] < request.json\n--suggest emits an unreviewed request from the raw draft and card. Exit 2 indicates invalid input.\n",
     );
     return;
   }
-  if (args.length > 1 || (args[0] && args[0] !== "--json"))
-    throw new Error("Expected --json or no argument. Read JSON from stdin.");
+  if (args.length > 1 || (args[0] && !["--json", "--suggest"].includes(args[0])))
+    throw new Error("Expected --json, --suggest or no argument. Read JSON from stdin.");
   const chunks: Buffer[] = [];
   let size = 0;
   for await (const chunk of stdin) {
@@ -67,6 +68,10 @@ async function main() {
     data = JSON.parse(Buffer.concat(chunks).toString("utf8"));
   } catch {
     throw new Error("Input is not valid JSON.");
+  }
+  if (args[0] === "--suggest") {
+    stdout.write(`${JSON.stringify(proposalRequest(data), null, 2)}\n`);
+    return;
   }
   const report = check(data);
   stdout.write(`${args[0] === "--json" ? JSON.stringify(report, null, 2) : render(report)}\n`);

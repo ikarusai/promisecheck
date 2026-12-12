@@ -2,7 +2,19 @@
 
 Start with the synthetic `examples/flagship.json`. The machine-readable contract is `request-v1.json` beside this guide in a skill bundle, or [the schema in the repository](https://github.com/ikarusai/promisecheck/blob/main/schema/request-v1.json). UTF-8 JSON goes in, a report comes out. Each run stands alone.
 
-## Draft and candidate review
+## Review a pasted draft
+
+Open the downloadable `packages/promisecheck-review.html` from a repository checkout, or `review.html` in an extracted skill. Choose **Try sample** to load a two-line draft and its synthetic card. For your own update, paste the draft, choose **Load card**, then confirm the project, customer and check date. The file picker accepts a v1 card object, a file with `card` and optional `scope`, or an existing v1 request. The screen reads only the card and suggested scope from that file. **Save card file** makes the card reusable for the next update. The sample uses a fixed historical review date.
+
+Read each highlighted phrase in its sentence. **Confirm** accepts your interpretation of the promise and runs the evidence check. **Correct** lets you change the highlighted words and terms before confirming. **Dismiss** removes a suggestion from the queue and leaves its text available for review. Highlight a missed promise in the draft and choose **Add selected claim**. The screen calculates the offsets.
+
+In **Sentence review**, record **Reviewed, no promise in remaining text** after reading the sentence. To record just a phrase, select it in the draft and choose **Mark no promise**. These decisions have their own record. They never add an approval, a finding or confirmed claim coverage. Expand **Exact coverage record** to inspect every raw gap.
+
+Editing a sentence reopens its decisions. An intact sentence outside the edit keeps its decisions when its position simply shifts. Ambiguous repeated text and changes to a recognized neighboring qualification reopen the affected review. Loading a card or changing review scope or date starts a fresh comparison. The reviewer still checks the meaning of the full draft after an edit.
+
+A skill can supply additional suggestions for the exact same draft through **Load skill suggestions**. The reader treats every imported candidate as unreviewed. For script use, `node scripts/check.mjs --suggest < raw-request.json` takes the usual v1 request without requiring `candidates` and emits suggested candidates. The browser and CLI use the same local proposal rules. Named dates, quantities and card vocabulary help find candidates. Indirect, quoted or unfamiliar language needs particular attention.
+
+## Draft and candidate review for programmatic use
 
 | Field | What the reviewer supplies |
 | --- | --- |

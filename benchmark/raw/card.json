@@ -1,0 +1,136 @@
+{
+  "schemaVersion": 1,
+  "scope": {
+    "project": "Field notes",
+    "customer": "Aster Bindery"
+  },
+  "card": {
+    "id": "March handoff",
+    "revision": "v1",
+    "reviewedRevision": "v1",
+    "reviewedOn": "2027-03-01",
+    "validThrough": "2027-03-31",
+    "approvals": [
+      {
+        "id": "r1",
+        "revision": "1",
+        "scope": {
+          "project": "Field notes",
+          "customer": "Aster Bindery"
+        },
+        "type": "date",
+        "subject": "dispatch",
+        "value": "2027-03-12",
+        "force": "commitment",
+        "conditions": [],
+        "authority": "Delivery lead",
+        "review": {
+          "by": "Card custodian",
+          "revision": "1",
+          "meaningAndAuthority": "confirmed"
+        },
+        "sourceId": "s1",
+        "sourceRevision": "1",
+        "quote": "The packet ships on 2027-03-12.",
+        "supersedes": []
+      },
+      {
+        "id": "r2",
+        "revision": "1",
+        "scope": {
+          "project": "Field notes",
+          "customer": "Aster Bindery"
+        },
+        "type": "feature",
+        "subject": "print-proof",
+        "value": "print proofs",
+        "force": "commitment",
+        "conditions": [],
+        "authority": "Delivery lead",
+        "review": {
+          "by": "Card custodian",
+          "revision": "1",
+          "meaningAndAuthority": "confirmed"
+        },
+        "sourceId": "s2",
+        "sourceRevision": "1",
+        "quote": "Your kit includes print proofs.",
+        "supersedes": []
+      },
+      {
+        "id": "r3",
+        "revision": "1",
+        "scope": {
+          "project": "Field notes",
+          "customer": "Aster Bindery"
+        },
+        "type": "delivery",
+        "subject": "quantity",
+        "value": "12 copies",
+        "force": "commitment",
+        "conditions": [],
+        "authority": "Delivery lead",
+        "review": {
+          "by": "Card custodian",
+          "revision": "1",
+          "meaningAndAuthority": "confirmed"
+        },
+        "sourceId": "s3",
+        "sourceRevision": "1",
+        "quote": "We will deliver 12 copies.",
+        "supersedes": []
+      },
+      {
+        "id": "r4",
+        "revision": "1",
+        "scope": {
+          "project": "Field notes",
+          "customer": "Aster Bindery"
+        },
+        "type": "feature",
+        "subject": "exports",
+        "value": "PDF export",
+        "force": "target",
+        "conditions": [
+          "after sign-off"
+        ],
+        "authority": "Delivery lead",
+        "review": {
+          "by": "Card custodian",
+          "revision": "1",
+          "meaningAndAuthority": "confirmed"
+        },
+        "sourceId": "s4",
+        "sourceRevision": "1",
+        "quote": "Targeting PDF export after sign-off.",
+        "supersedes": []
+      }
+    ],
+    "sources": [
+      {
+        "id": "s1",
+        "revision": "1",
+        "locator": "Handoff notes §1",
+        "excerpt": "The packet ships on 2027-03-12."
+      },
+      {
+        "id": "s2",
+        "revision": "1",
+        "locator": "Handoff notes §2",
+        "excerpt": "Your kit includes print proofs."
+      },
+      {
+        "id": "s3",
+        "revision": "1",
+        "locator": "Handoff notes §3",
+        "excerpt": "We will deliver 12 copies."
+      },
+      {
+        "id": "s4",
+        "revision": "1",
+        "locator": "Handoff notes §4",
+        "excerpt": "Targeting PDF export after sign-off."
+      }
+    ]
+  }
+}

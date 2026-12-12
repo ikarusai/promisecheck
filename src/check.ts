@@ -183,7 +183,7 @@ function assess(
 
 export function check(input: unknown) {
   const serialized = JSON.stringify(input);
-  if (!serialized || Buffer.byteLength(serialized) > MAX_BYTES)
+  if (!serialized || new TextEncoder().encode(serialized).length > MAX_BYTES)
     throw new Error("Input must be JSON within the 512 KiB limit.");
   const parsed = requestSchema.safeParse(input);
   if (!parsed.success) {

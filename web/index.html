@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'none'; script-src 'sha256-__SCRIPT_HASH__'; style-src 'unsafe-inline'; img-src data:; connect-src 'none'; base-uri 'none'; form-action 'none'"
+    >
+    <title>PromiseCheck — Draft review</title>
+    <style>
+    /*__STYLE__*/
+    </style>
+  </head>
+  <body>
+    <a href="#main" class="skip">Skip to review</a>
+    <header class="top">
+      <div class="top-inner">
+        <div class="wordmark">
+          <span class="logo" aria-hidden="true"><i></i></span>PromiseCheck
+        </div>
+        <nav aria-label="Workspace">
+          <button id="nav-review" aria-current="page">Draft review</button
+          ><button id="nav-pilot">Reviewer pilot</button>
+        </nav>
+        <span class="local"><i></i> Local session</span>
+      </div>
+    </header>
+    <main id="main">
+      <section class="lead">
+        <div>
+          <h1 id="title">Draft review</h1>
+          <p id="subtitle">Check the promises in your draft against a reviewed approval card.</p>
+        </div>
+        <div id="lead-actions">
+          <button id="sample" class="primary"><span aria-hidden="true">▷</span> Try sample</button
+          ><button id="new-draft" class="plain" hidden>New draft</button>
+        </div>
+      </section>
+      <p id="notice" role="status" aria-live="polite" hidden></p>
+      <section id="pilot-panel" hidden></section>
+      <div id="workspace" class="workspace">
+        <div class="left">
+          <section class="panel draft-panel">
+            <div class="panel-head">
+              <div class="with-icon">
+                <span class="docicon" aria-hidden="true"></span>
+                <h2>Your draft</h2>
+              </div>
+              <span id="draft-mode" class="meta">Editable</span>
+            </div>
+            <label for="draft" class="sr">Customer-facing draft</label
+            ><textarea
+              id="draft"
+              maxlength="65536"
+              spellcheck="false"
+              autocomplete="off"
+              placeholder="Paste the update you plan to send…"
+            ></textarea>
+            <div class="editor-foot">
+              <span id="draft-count" class="meta">0 words</span>
+              <div class="actions">
+                <button class="link" id="mark-selection">Mark no promise</button
+                ><button class="link" id="add-selection">Add selected claim</button>
+              </div>
+            </div>
+          </section>
+          <section class="panel card-panel">
+            <div class="panel-head">
+              <div class="with-icon">
+                <span class="cardicon" aria-hidden="true"></span>
+                <h2>Approval card</h2>
+              </div>
+              <button id="load-card" class="link">Load card</button>
+            </div>
+            <div id="card-body"></div>
+            <input type="file" id="card-file" accept=".json,application/json" hidden><input
+              type="file"
+              id="proposal-file"
+              accept=".json,application/json"
+              hidden
+            >
+          </section>
+          <section class="panel" id="coverage">
+            <div class="panel-head">
+              <h2>Sentence review</h2>
+              <span id="sentence-count" class="meta"></span>
+            </div>
+            <div id="sentences"></div>
+            <details id="coverage-detail">
+              <summary>Exact coverage record</summary>
+              <div id="raw-coverage"></div>
+            </details>
+          </section>
+        </div>
+        <div class="right">
+          <section class="panel queue" id="queue">
+            <div class="panel-head">
+              <div class="with-icon">
+                <span class="listicon" aria-hidden="true"></span>
+                <h2>Review queue</h2>
+              </div>
+              <span id="pending-count" class="queue-badge">0 pending</span>
+            </div>
+            <p id="queue-summary" class="queue-summary"></p>
+            <div class="tabbar" role="group" aria-label="Filter claims">
+              <button id="tab-pending" aria-pressed="true">Suggestions</button
+              ><button id="tab-confirmed" aria-pressed="false">Findings</button
+              ><button id="tab-dismissed" aria-pressed="false">Dismissed</button>
+            </div>
+            <div id="items"></div>
+            <div class="queue-foot">
+              <button id="import-proposals" class="link">Load skill suggestions</button>
+            </div>
+          </section>
+          <section id="record-panel" class="panel" hidden></section>
+        </div>
+      </div>
+      <footer>
+        <span class="footmark">PromiseCheck</span
+        ><span>Drafts stay in this browser tab. The reviewer makes the final call.</span>
+      </footer>
+    </main>
+    <dialog id="modal">
+      <div class="dialog-head">
+        <h2 id="modal-title"></h2>
+        <button id="modal-close" class="plain" aria-label="Close dialog">×</button>
+      </div>
+      <div id="modal-body"></div>
+    </dialog>
+    <noscript>Enable JavaScript in this local file to use the review screen.</noscript>
+    <script>
+    /*__APP__*/
+    </script>
+  </body>
+</html>

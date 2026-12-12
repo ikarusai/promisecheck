@@ -13,6 +13,7 @@ ROOT = Path(__file__).resolve().parents[1]
 HOSTS = ("claude", "chatgpt")
 PREFIX = "promisecheck/"
 SHARED = {
+    "review.html": "packages/promisecheck-review.html",
     "scripts/check.mjs": "dist/check.mjs",
     "references/input.md": "docs/input.md",
     "references/request-v1.json": "schema/request-v1.json",
@@ -93,6 +94,11 @@ def exercise(host, demo=False):
         result = run(json.dumps(empty).encode())
         require(result["coverage"]["unreviewed"] == [{"start": 0, "end": 28, "text": empty["draft"]}], "Hidden draft")
         require(result["disposition"] == "human-review-required" and result["unknowns"], "Missing review obligation")
+        raw = json.loads(input_data)
+        del raw["candidates"]
+        suggested = subprocess.run([*args, "--suggest"], cwd=work, input=json.dumps(raw).encode(), capture_output=True, check=True)
+        proposed = json.loads(suggested.stdout)["candidates"]
+        require([item["value"] for item in proposed] == ["Friday", "SSO"] and all(item["review"] == "suggested" for item in proposed), "Suggestion helper did not return unreviewed claims")
     digest = hashlib.sha256(path.read_bytes()).hexdigest()
     print(f"{path.name}  {digest}  layout, metadata, payloads and extracted helper passed")
 
@@ -105,6 +111,11 @@ def main():
         return
     require((ROOT / "dist/request-v1.json").read_bytes() == (ROOT / "schema/request-v1.json").read_bytes(),
             "Published JSON Schema differs from the runtime contract")
+    screen = (ROOT / "dist/promisecheck-review.html").read_bytes()
+    target = ROOT / "packages/promisecheck-review.html"
+    if action == "build":
+        target.write_bytes(screen)
+    require(target.read_bytes() == screen, "Published review screen differs from source")
     for host in HOSTS:
         if action == "build":
             build(host)

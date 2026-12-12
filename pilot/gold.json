@@ -1,0 +1,30 @@
+[
+  {
+    "id": "A1",
+    "risks": [
+      "Thursday",
+      "tracking"
+    ]
+  },
+  {
+    "id": "A2",
+    "risks": [
+      "Tuesday",
+      "gift wrapping"
+    ]
+  },
+  {
+    "id": "B1",
+    "risks": [
+      "40 copies",
+      "Weekend support"
+    ]
+  },
+  {
+    "id": "B2",
+    "risks": [
+      "60 sets",
+      "Rush shipping"
+    ]
+  }
+]

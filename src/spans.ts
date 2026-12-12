@@ -20,7 +20,7 @@ function splitsSurrogate(text: string, offset: number): boolean {
   const after = text.charCodeAt(offset);
   return before >= 0xd800 && before <= 0xdbff && after >= 0xdc00 && after <= 0xdfff;
 }
-export function literal(draft: string, c: Candidate): boolean {
+export function literal(draft: string, c: Pick<Candidate, "start" | "end" | "text">): boolean {
   return (
     c.start >= 0 &&
     c.end > c.start &&
