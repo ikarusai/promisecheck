@@ -1,0 +1,307 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "schemaVersion": {
+      "type": "number",
+      "const": 1
+    },
+    "asOf": {
+      "type": "string",
+      "maxLength": 256
+    },
+    "draft": {
+      "type": "string",
+      "maxLength": 65536
+    },
+    "scope": {
+      "type": "object",
+      "properties": {
+        "project": {
+          "type": "string",
+          "maxLength": 256
+        },
+        "customer": {
+          "type": "string",
+          "maxLength": 256
+        }
+      },
+      "additionalProperties": false
+    },
+    "card": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "maxLength": 256
+        },
+        "revision": {
+          "type": "string",
+          "maxLength": 256
+        },
+        "reviewedRevision": {
+          "type": "string",
+          "maxLength": 256
+        },
+        "reviewedOn": {
+          "type": "string",
+          "maxLength": 256
+        },
+        "validThrough": {
+          "type": "string",
+          "maxLength": 256
+        },
+        "approvals": {
+          "maxItems": 128,
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "scope": {
+                "type": "object",
+                "properties": {
+                  "project": {
+                    "type": "string",
+                    "maxLength": 256
+                  },
+                  "customer": {
+                    "type": "string",
+                    "maxLength": 256
+                  }
+                },
+                "additionalProperties": false
+              },
+              "type": {
+                "type": "string",
+                "enum": [
+                  "date",
+                  "feature",
+                  "delivery"
+                ]
+              },
+              "subject": {
+                "type": "string",
+                "maxLength": 256
+              },
+              "value": {
+                "type": "string",
+                "maxLength": 256
+              },
+              "calendarDate": {
+                "type": "string",
+                "maxLength": 256
+              },
+              "force": {
+                "type": "string",
+                "enum": [
+                  "target",
+                  "commitment",
+                  "guarantee",
+                  "ambiguous"
+                ]
+              },
+              "conditions": {
+                "maxItems": 32,
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "maxLength": 256
+                }
+              },
+              "id": {
+                "type": "string",
+                "maxLength": 256
+              },
+              "revision": {
+                "type": "string",
+                "maxLength": 256
+              },
+              "authority": {
+                "type": "string",
+                "maxLength": 256
+              },
+              "review": {
+                "type": "object",
+                "properties": {
+                  "by": {
+                    "type": "string",
+                    "maxLength": 256
+                  },
+                  "revision": {
+                    "type": "string",
+                    "maxLength": 256
+                  },
+                  "meaningAndAuthority": {
+                    "type": "string",
+                    "enum": [
+                      "confirmed",
+                      "unconfirmed"
+                    ]
+                  }
+                },
+                "additionalProperties": false
+              },
+              "sourceId": {
+                "type": "string",
+                "maxLength": 256
+              },
+              "sourceRevision": {
+                "type": "string",
+                "maxLength": 256
+              },
+              "quote": {
+                "type": "string",
+                "maxLength": 8192
+              },
+              "quoteStart": {
+                "type": "integer",
+                "minimum": -9007199254740991,
+                "maximum": 9007199254740991
+              },
+              "supersedes": {
+                "maxItems": 128,
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "maxLength": 256
+                }
+              }
+            },
+            "additionalProperties": false
+          }
+        },
+        "sources": {
+          "maxItems": 128,
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "type": "string",
+                "maxLength": 256
+              },
+              "revision": {
+                "type": "string",
+                "maxLength": 256
+              },
+              "locator": {
+                "type": "string",
+                "maxLength": 256
+              },
+              "excerpt": {
+                "type": "string",
+                "maxLength": 8192
+              }
+            },
+            "additionalProperties": false
+          }
+        }
+      },
+      "required": [
+        "approvals",
+        "sources"
+      ],
+      "additionalProperties": false
+    },
+    "candidates": {
+      "maxItems": 128,
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "scope": {
+            "type": "object",
+            "properties": {
+              "project": {
+                "type": "string",
+                "maxLength": 256
+              },
+              "customer": {
+                "type": "string",
+                "maxLength": 256
+              }
+            },
+            "additionalProperties": false
+          },
+          "type": {
+            "type": "string",
+            "enum": [
+              "date",
+              "feature",
+              "delivery"
+            ]
+          },
+          "subject": {
+            "type": "string",
+            "maxLength": 256
+          },
+          "value": {
+            "type": "string",
+            "maxLength": 256
+          },
+          "calendarDate": {
+            "type": "string",
+            "maxLength": 256
+          },
+          "force": {
+            "type": "string",
+            "enum": [
+              "target",
+              "commitment",
+              "guarantee",
+              "ambiguous"
+            ]
+          },
+          "conditions": {
+            "maxItems": 32,
+            "type": "array",
+            "items": {
+              "type": "string",
+              "maxLength": 256
+            }
+          },
+          "id": {
+            "type": "string",
+            "maxLength": 256
+          },
+          "start": {
+            "type": "integer",
+            "minimum": -9007199254740991,
+            "maximum": 9007199254740991
+          },
+          "end": {
+            "type": "integer",
+            "minimum": -9007199254740991,
+            "maximum": 9007199254740991
+          },
+          "text": {
+            "type": "string",
+            "maxLength": 8192
+          },
+          "review": {
+            "type": "string",
+            "enum": [
+              "reviewed",
+              "suggested"
+            ]
+          }
+        },
+        "required": [
+          "id",
+          "start",
+          "end",
+          "text",
+          "review"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  "required": [
+    "schemaVersion",
+    "draft",
+    "card",
+    "candidates"
+  ],
+  "additionalProperties": false
+}

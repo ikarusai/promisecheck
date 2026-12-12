@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "asOf": "2026-04-15",
+  "draft": "We guarantee Friday and SSO.",
+  "scope": {
+    "project": "Lantern",
+    "customer": "Fable Mill"
+  },
+  "card": {
+    "id": "release-card",
+    "revision": "card-4",
+    "reviewedRevision": "card-4",
+    "reviewedOn": "2026-04-10",
+    "validThrough": "2026-04-30",
+    "approvals": [
+      {
+        "id": "a1",
+        "revision": "r1",
+        "scope": {
+          "project": "Lantern",
+          "customer": "Fable Mill"
+        },
+        "type": "date",
+        "subject": "pilot-ship",
+        "value": "Friday",
+        "force": "target",
+        "conditions": [
+          "subject to QA"
+        ],
+        "authority": "Pilot release owner",
+        "review": {
+          "by": "Card reviewer",
+          "revision": "r1",
+          "meaningAndAuthority": "confirmed"
+        },
+        "sourceId": "s1",
+        "sourceRevision": "v1",
+        "quote": "Targeting Friday, subject to QA",
+        "supersedes": [],
+        "calendarDate": "2026-04-17"
+      }
+    ],
+    "sources": [
+      {
+        "id": "s1",
+        "revision": "v1",
+        "locator": "Decision book §1",
+        "excerpt": "Decision for the pilot:\nTargeting Friday, subject to QA\nNext review is pending."
+      }
+    ]
+  },
+  "candidates": [
+    {
+      "id": "c1",
+      "text": "We guarantee Friday",
+      "review": "reviewed",
+      "scope": {
+        "project": "Lantern",
+        "customer": "Fable Mill"
+      },
+      "type": "date",
+      "subject": "pilot-ship",
+      "value": "Friday",
+      "force": "guarantee",
+      "conditions": [],
+      "start": 0,
+      "end": 19,
+      "calendarDate": "2026-04-17"
+    },
+    {
+      "id": "c2",
+      "text": "SSO",
+      "review": "reviewed",
+      "scope": {
+        "project": "Lantern",
+        "customer": "Fable Mill"
+      },
+      "type": "feature",
+      "subject": "sso",
+      "value": "SSO",
+      "force": "guarantee",
+      "conditions": [],
+      "start": 24,
+      "end": 27
+    }
+  ]
+}

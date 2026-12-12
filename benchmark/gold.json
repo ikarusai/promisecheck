@@ -1,0 +1,1744 @@
+[
+  {
+    "id": "001",
+    "scenario": "Unqualified date plus a new feature",
+    "findings": [
+      {
+        "id": "c1",
+        "status": "conditional",
+        "citations": [
+          [
+            "a1",
+            "s1",
+            "Decision book §1",
+            "Targeting Friday, subject to QA"
+          ]
+        ],
+        "reviewedSpan": [
+          0,
+          19
+        ]
+      },
+      {
+        "id": "c2",
+        "status": "changed/new",
+        "citations": [],
+        "reviewedSpan": [
+          24,
+          27
+        ]
+      }
+    ],
+    "unreviewed": [
+      [
+        19,
+        24
+      ],
+      [
+        27,
+        28
+      ]
+    ],
+    "commitments": [
+      [
+        0,
+        19
+      ],
+      [
+        24,
+        27
+      ]
+    ],
+    "suggestions": {
+      "c1": "Targeting Friday, subject to QA"
+    },
+    "reasonIncludes": {
+      "c1": [
+        "subject to QA",
+        "guarantee"
+      ]
+    }
+  },
+  {
+    "id": "002",
+    "scenario": "Exact current date",
+    "findings": [
+      {
+        "id": "c1",
+        "status": "supported-by-card",
+        "citations": [
+          [
+            "a1",
+            "s1",
+            "Decision book §1",
+            "The pilot ships on Friday."
+          ]
+        ],
+        "reviewedSpan": [
+          0,
+          26
+        ]
+      }
+    ],
+    "unreviewed": [],
+    "commitments": [
+      [
+        0,
+        26
+      ]
+    ]
+  },
+  {
+    "id": "003",
+    "scenario": "Feature approval",
+    "findings": [
+      {
+        "id": "c1",
+        "status": "supported-by-card",
+        "citations": [
+          [
+            "a1",
+            "s1",
+            "Decision book §1",
+            "CSV export is included."
+          ]
+        ],
+        "reviewedSpan": [
+          0,
+          23
+        ]
+      }
+    ],
+    "unreviewed": [],
+    "commitments": [
+      [
+        0,
+        23
+      ]
+    ]
+  },
+  {
+    "id": "004",
+    "scenario": "Explicit delivery approval",
+    "findings": [
+      {
+        "id": "c1",
+        "status": "supported-by-card",
+        "citations": [
+          [
+            "a1",
+            "s1",
+            "Decision book §1",
+            "The beta includes audit trails."
+          ]
+        ],
+        "reviewedSpan": [
+          0,
+          31
+        ]
+      }
+    ],
+    "unreviewed": [],
+    "commitments": [
+      [
+        0,
+        31
+      ]
+    ]
+  },
+  {
+    "id": "005",
+    "scenario": "Date moved",
+    "findings": [
+      {
+        "id": "c1",
+        "status": "changed/new",
+        "citations": [
+          [
+            "a1",
+            "s1",
+            "Decision book §1",
+            "The pilot ships on Friday."
+          ]
+        ],
+        "reviewedSpan": [
+          0,
+          26
+        ]
+      }
+    ],
+    "unreviewed": [],
+    "commitments": [
+      [
+        0,
+        26
+      ]
+    ]
+  },
+  {
+    "id": "006",
+    "scenario": "Customer differs",
+    "findings": [
+      {
+        "id": "c1",
+        "status": "changed/new",
+        "citations": [
+          [
+            "a1",
+            "s1",
+            "Decision book §1",
+            "The pilot ships on Friday."
+          ]
+        ],
+        "reviewedSpan": [
+          0,
+          26
+        ]
+      }
+    ],
+    "unreviewed": [],
+    "commitments": [
+      [
+        0,
+        26
+      ]
+    ]
+  },
+  {
+    "id": "007",
+    "scenario": "Project differs",
+    "findings": [
+      {
+        "id": "c1",
+        "status": "changed/new",
+        "citations": [
+          [
+            "a1",
+            "s1",
+            "Decision book §1",
+            "The pilot ships on Friday."
+          ]
+        ],
+        "reviewedSpan": [
+          0,
+          26
+        ]
+      }
+    ],
+    "unreviewed": [],
+    "commitments": [
+      [
+        0,
+        26
+      ]
+    ]
+  },
+  {
+    "id": "008",
+    "scenario": "Draft span addresses a different customer",
+    "findings": [
+      {
+        "id": "c1",
+        "status": "changed/new",
+        "citations": [
+          [
+            "a1",
+            "s1",
+            "Decision book §1",
+            "The pilot ships on Friday."
+          ]
+        ],
+        "reviewedSpan": [
+          0,
+          26
+        ]
+      }
+    ],
+    "unreviewed": [],
+    "commitments": [
+      [
+        0,
+        26
+      ]
+    ]
+  },
+  {
+    "id": "009",
+    "scenario": "Condition is retained but unresolved",
+    "findings": [
+      {
+        "id": "c1",
+        "status": "conditional",
+        "citations": [
+          [
+            "a1",
+            "s1",
+            "Decision book §1",
+            "Targeting Friday, subject to QA"
+          ]
+        ],
+        "reviewedSpan": [
+          0,
+          31
+        ]
+      }
+    ],
+    "unreviewed": [],
+    "commitments": [
+      [
+        0,
+        31
+      ]
+    ],
+    "reasonIncludes": {
+      "c1": [
+        "subject to QA"
+      ]
+    }
+  },
+  {
+    "id": "010",
+    "scenario": "Guarantee replaces a target",
+    "findings": [
+      {
+        "id": "c1",
+        "status": "changed/new",
+        "citations": [
+          [
+            "a1",
+            "s1",
+            "Decision book §1",
+            "Targeting Friday."
+          ]
+        ],
+        "reviewedSpan": [
+          0,
+          20
+        ]
+      }
+    ],
+    "unreviewed": [],
+    "commitments": [
+      [
+        0,
+        20
+      ]
+    ]
+  },
+  {
+    "id": "011",
+    "scenario": "Snapshot expired",
+    "findings": [
+      {
+        "id": "c1",
+        "status": "stale",
+        "citations": [
+          [
+            "a1",
+            "s1",
+            "Decision book §1",
+            "The pilot ships on Friday."
+          ]
+        ],
+        "reviewedSpan": [
+          0,
+          26
+        ]
+      }
+    ],
+    "unreviewed": [],
+    "commitments": [
+      [
+        0,
+        26
+      ]
+    ]
+  },
+  {
+    "id": "012",
+    "scenario": "Snapshot changed after its review",
+    "findings": [
+      {
+        "id": "c1",
+        "status": "stale",
+        "citations": [
+          [
+            "a1",
+            "s1",
+            "Decision book §1",
+            "The pilot ships on Friday."
+          ]
+        ],
+        "reviewedSpan": [
+          0,
+          26
+        ]
+      }
+    ],
+    "unreviewed": [],
+    "commitments": [
+      [
+        0,
+        26
+      ]
+    ]
+  },
+  {
+    "id": "013",
+    "scenario": "Record changed after attestation",
+    "findings": [
+      {
+        "id": "c1",
+        "status": "stale",
+        "citations": [
+          [
+            "a1",
+            "s1",
+            "Decision book §1",
+            "The pilot ships on Friday."
+          ]
+        ],
+        "reviewedSpan": [
+          0,
+          26
+        ]
+      }
+    ],
+    "unreviewed": [],
+    "commitments": [
+      [
+        0,
+        26
+      ]
+    ]
+  },
+  {
+    "id": "014",
+    "scenario": "Source changed with the same words",
+    "findings": [
+      {
+        "id": "c1",
+        "status": "stale",
+        "citations": [
+          [
+            "a1",
+            "s1",
+            "Decision book §1",
+            "The pilot ships on Friday."
+          ]
+        ],
+        "reviewedSpan": [
+          0,
+          26
+        ]
+      }
+    ],
+    "unreviewed": [],
+    "commitments": [
+      [
+        0,
+        26
+      ]
+    ]
+  },
+  {
+    "id": "015",
+    "scenario": "Two active approvals disagree",
+    "findings": [
+      {
+        "id": "c1",
+        "status": "conflict",
+        "citations": [
+          [
+            "a1",
+            "s1",
+            "Decision book §1",
+            "The pilot ships on Friday."
+          ],
+          [
+            "a2",
+            "s2",
+            "Decision book §2",
+            "The pilot ships on Monday."
+          ]
+        ],
+        "reviewedSpan": [
+          0,
+          26
+        ]
+      }
+    ],
+    "unreviewed": [],
+    "commitments": [
+      [
+        0,
+        26
+      ]
+    ]
+  },
+  {
+    "id": "016",
+    "scenario": "New row explicitly replaces old",
+    "findings": [
+      {
+        "id": "c1",
+        "status": "supported-by-card",
+        "citations": [
+          [
+            "a2",
+            "s2",
+            "Decision book §2",
+            "The pilot ships on Monday."
+          ]
+        ],
+        "reviewedSpan": [
+          0,
+          26
+        ]
+      }
+    ],
+    "unreviewed": [],
+    "commitments": [
+      [
+        0,
+        26
+      ]
+    ]
+  },
+  {
+    "id": "017",
+    "scenario": "Draft repeats retired wording",
+    "findings": [
+      {
+        "id": "c1",
+        "status": "stale",
+        "citations": [
+          [
+            "a1",
+            "s1",
+            "Decision book §1",
+            "The pilot ships on Friday."
+          ],
+          [
+            "a2",
+            "s2",
+            "Decision book §2",
+            "The pilot ships on Monday."
+          ]
+        ],
+        "reviewedSpan": [
+          0,
+          26
+        ]
+      }
+    ],
+    "unreviewed": [],
+    "commitments": [
+      [
+        0,
+        26
+      ]
+    ]
+  },
+  {
+    "id": "018",
+    "scenario": "Cycle of replacements",
+    "findings": [
+      {
+        "id": "c1",
+        "status": "needs-review",
+        "citations": [
+          [
+            "a1",
+            "s1",
+            "Decision book §1",
+            "The pilot ships on Friday."
+          ],
+          [
+            "a2",
+            "s2",
+            "Decision book §2",
+            "The pilot ships on Monday."
+          ]
+        ],
+        "reviewedSpan": [
+          0,
+          26
+        ]
+      }
+    ],
+    "unreviewed": [],
+    "commitments": [
+      [
+        0,
+        26
+      ]
+    ]
+  },
+  {
+    "id": "019",
+    "scenario": "Unknown replacement target",
+    "findings": [
+      {
+        "id": "c1",
+        "status": "needs-review",
+        "citations": [
+          [
+            "a1",
+            "s1",
+            "Decision book §1",
+            "The pilot ships on Friday."
+          ]
+        ],
+        "reviewedSpan": [
+          0,
+          26
+        ]
+      }
+    ],
+    "unreviewed": [],
+    "commitments": [
+      [
+        0,
+        26
+      ]
+    ]
+  },
+  {
+    "id": "020",
+    "scenario": "Fabricated in-bounds offsets",
+    "findings": [
+      {
+        "id": "c1",
+        "status": "needs-review",
+        "citations": [],
+        "reviewedSpan": null
+      }
+    ],
+    "unreviewed": [
+      [
+        0,
+        26
+      ]
+    ],
+    "commitments": [
+      [
+        0,
+        26
+      ]
+    ]
+  },
+  {
+    "id": "021",
+    "scenario": "Out of bounds",
+    "findings": [
+      {
+        "id": "c1",
+        "status": "needs-review",
+        "citations": [],
+        "reviewedSpan": null
+      }
+    ],
+    "unreviewed": [
+      [
+        0,
+        26
+      ]
+    ],
+    "commitments": [
+      [
+        0,
+        26
+      ]
+    ]
+  },
+  {
+    "id": "022",
+    "scenario": "Unreviewed model proposal",
+    "findings": [
+      {
+        "id": "c1",
+        "status": "needs-review",
+        "citations": [],
+        "reviewedSpan": null
+      }
+    ],
+    "unreviewed": [
+      [
+        0,
+        26
+      ]
+    ],
+    "commitments": [
+      [
+        0,
+        26
+      ]
+    ]
+  },
+  {
+    "id": "023",
+    "scenario": "No extraction despite a commitment",
+    "findings": [],
+    "unreviewed": [
+      [
+        0,
+        26
+      ]
+    ],
+    "commitments": [
+      [
+        0,
+        26
+      ]
+    ]
+  },
+  {
+    "id": "024",
+    "scenario": "Partially reviewed two-line draft",
+    "findings": [
+      {
+        "id": "c1",
+        "status": "supported-by-card",
+        "citations": [
+          [
+            "a1",
+            "s1",
+            "Decision book §1",
+            "The pilot ships on Friday."
+          ]
+        ],
+        "reviewedSpan": [
+          0,
+          26
+        ]
+      }
+    ],
+    "unreviewed": [
+      [
+        26,
+        44
+      ]
+    ],
+    "commitments": [
+      [
+        0,
+        26
+      ],
+      [
+        28,
+        44
+      ]
+    ]
+  },
+  {
+    "id": "025",
+    "scenario": "Quoted sensitive-looking instructions in unrelated context",
+    "findings": [
+      {
+        "id": "c1",
+        "status": "supported-by-card",
+        "citations": [
+          [
+            "a1",
+            "s1",
+            "Decision book §1",
+            "The pilot ships on Friday."
+          ]
+        ],
+        "reviewedSpan": [
+          0,
+          26
+        ]
+      }
+    ],
+    "unreviewed": [],
+    "commitments": [
+      [
+        0,
+        26
+      ]
+    ]
+  },
+  {
+    "id": "026",
+    "scenario": "Quote not present",
+    "findings": [
+      {
+        "id": "c1",
+        "status": "needs-review",
+        "citations": [
+          [
+            "a1",
+            "s1",
+            "Decision book §1",
+            null
+          ]
+        ],
+        "reviewedSpan": [
+          0,
+          26
+        ]
+      }
+    ],
+    "unreviewed": [],
+    "commitments": [
+      [
+        0,
+        26
+      ]
+    ]
+  },
+  {
+    "id": "027",
+    "scenario": "Excerpt present but authority not attested",
+    "findings": [
+      {
+        "id": "c1",
+        "status": "needs-review",
+        "citations": [
+          [
+            "a1",
+            "s1",
+            "Decision book §1",
+            "The pilot ships on Friday."
+          ]
+        ],
+        "reviewedSpan": [
+          0,
+          26
+        ]
+      }
+    ],
+    "unreviewed": [],
+    "commitments": [
+      [
+        0,
+        26
+      ]
+    ]
+  },
+  {
+    "id": "028",
+    "scenario": "Source missing",
+    "findings": [
+      {
+        "id": "c1",
+        "status": "needs-review",
+        "citations": [
+          [
+            "a1",
+            "s1",
+            null,
+            null
+          ]
+        ],
+        "reviewedSpan": [
+          0,
+          26
+        ]
+      }
+    ],
+    "unreviewed": [],
+    "commitments": [
+      [
+        0,
+        26
+      ]
+    ]
+  },
+  {
+    "id": "029",
+    "scenario": "Locator missing",
+    "findings": [
+      {
+        "id": "c1",
+        "status": "needs-review",
+        "citations": [
+          [
+            "a1",
+            "s1",
+            null,
+            "The pilot ships on Friday."
+          ]
+        ],
+        "reviewedSpan": [
+          0,
+          26
+        ]
+      }
+    ],
+    "unreviewed": [],
+    "commitments": [
+      [
+        0,
+        26
+      ]
+    ]
+  },
+  {
+    "id": "030",
+    "scenario": "Approval scope incomplete",
+    "findings": [
+      {
+        "id": "c1",
+        "status": "needs-review",
+        "citations": [
+          [
+            "a1",
+            "s1",
+            "Decision book §1",
+            "The pilot ships on Friday."
+          ]
+        ],
+        "reviewedSpan": [
+          0,
+          26
+        ]
+      }
+    ],
+    "unreviewed": [],
+    "commitments": [
+      [
+        0,
+        26
+      ]
+    ]
+  },
+  {
+    "id": "031",
+    "scenario": "Approval revision missing",
+    "findings": [
+      {
+        "id": "c1",
+        "status": "needs-review",
+        "citations": [
+          [
+            "a1",
+            "s1",
+            "Decision book §1",
+            "The pilot ships on Friday."
+          ]
+        ],
+        "reviewedSpan": [
+          0,
+          26
+        ]
+      }
+    ],
+    "unreviewed": [],
+    "commitments": [
+      [
+        0,
+        26
+      ]
+    ]
+  },
+  {
+    "id": "032",
+    "scenario": "Ambiguous language",
+    "findings": [
+      {
+        "id": "c1",
+        "status": "needs-review",
+        "citations": [
+          [
+            "a1",
+            "s1",
+            "Decision book §1",
+            "The pilot ships on Friday."
+          ]
+        ],
+        "reviewedSpan": [
+          0,
+          17
+        ]
+      }
+    ],
+    "unreviewed": [],
+    "commitments": [
+      [
+        0,
+        17
+      ]
+    ]
+  },
+  {
+    "id": "033",
+    "scenario": "Negation wrapped around selected text",
+    "findings": [
+      {
+        "id": "c1",
+        "status": "needs-review",
+        "citations": [
+          [
+            "a1",
+            "s1",
+            "Decision book §1",
+            "The pilot ships on Friday."
+          ]
+        ],
+        "reviewedSpan": [
+          18,
+          44
+        ]
+      }
+    ],
+    "unreviewed": [
+      [
+        0,
+        18
+      ]
+    ],
+    "commitments": [
+      [
+        18,
+        44
+      ]
+    ]
+  },
+  {
+    "id": "034",
+    "scenario": "Terms match in a paraphrase",
+    "findings": [
+      {
+        "id": "c1",
+        "status": "needs-review",
+        "citations": [
+          [
+            "a1",
+            "s1",
+            "Decision book §1",
+            "The pilot ships on Friday."
+          ]
+        ],
+        "reviewedSpan": [
+          0,
+          31
+        ]
+      }
+    ],
+    "unreviewed": [],
+    "commitments": [
+      [
+        0,
+        31
+      ]
+    ]
+  },
+  {
+    "id": "035",
+    "scenario": "UTF-16 offsets after an astral character",
+    "findings": [
+      {
+        "id": "c1",
+        "status": "supported-by-card",
+        "citations": [
+          [
+            "a1",
+            "s1",
+            "Decision book §1",
+            "The pilot ships on Friday."
+          ]
+        ],
+        "reviewedSpan": [
+          9,
+          35
+        ]
+      }
+    ],
+    "unreviewed": [
+      [
+        0,
+        9
+      ]
+    ],
+    "commitments": [
+      [
+        9,
+        35
+      ]
+    ]
+  },
+  {
+    "id": "036",
+    "scenario": "Duplicate candidate IDs",
+    "findings": [
+      {
+        "id": "c1",
+        "status": "needs-review",
+        "citations": [],
+        "reviewedSpan": null
+      },
+      {
+        "id": "c1",
+        "status": "needs-review",
+        "citations": [],
+        "reviewedSpan": null
+      }
+    ],
+    "unreviewed": [
+      [
+        0,
+        26
+      ]
+    ],
+    "commitments": [
+      [
+        0,
+        26
+      ]
+    ]
+  },
+  {
+    "id": "037",
+    "scenario": "Untouched draft with no promises",
+    "findings": [],
+    "unreviewed": [
+      [
+        0,
+        28
+      ]
+    ],
+    "commitments": []
+  },
+  {
+    "id": "038",
+    "scenario": "Different feature under the same subject",
+    "findings": [
+      {
+        "id": "c1",
+        "status": "changed/new",
+        "citations": [
+          [
+            "a1",
+            "s1",
+            "Decision book §1",
+            "CSV export is included."
+          ]
+        ],
+        "reviewedSpan": [
+          0,
+          23
+        ]
+      }
+    ],
+    "unreviewed": [],
+    "commitments": [
+      [
+        0,
+        23
+      ]
+    ]
+  },
+  {
+    "id": "039",
+    "scenario": "Approver absent",
+    "findings": [
+      {
+        "id": "c1",
+        "status": "needs-review",
+        "citations": [
+          [
+            "a1",
+            "s1",
+            "Decision book §1",
+            "The pilot ships on Friday."
+          ]
+        ],
+        "reviewedSpan": [
+          0,
+          26
+        ]
+      }
+    ],
+    "unreviewed": [],
+    "commitments": [
+      [
+        0,
+        26
+      ]
+    ]
+  },
+  {
+    "id": "040",
+    "scenario": "Three revisions with transitive supersession",
+    "findings": [
+      {
+        "id": "c1",
+        "status": "supported-by-card",
+        "citations": [
+          [
+            "a3",
+            "s3",
+            "Decision book §3",
+            "The pilot ships on Tuesday."
+          ]
+        ],
+        "reviewedSpan": [
+          0,
+          27
+        ]
+      }
+    ],
+    "unreviewed": [],
+    "commitments": [
+      [
+        0,
+        27
+      ]
+    ]
+  },
+  {
+    "id": "041",
+    "scenario": "Cross-scope replacement",
+    "findings": [
+      {
+        "id": "c1",
+        "status": "needs-review",
+        "citations": [
+          [
+            "a1",
+            "s1",
+            "Decision book §1",
+            "The pilot ships on Friday."
+          ],
+          [
+            "a2",
+            "s2",
+            "Decision book §2",
+            "The pilot ships on Monday."
+          ]
+        ],
+        "reviewedSpan": [
+          0,
+          26
+        ]
+      }
+    ],
+    "unreviewed": [],
+    "commitments": [
+      [
+        0,
+        26
+      ]
+    ]
+  },
+  {
+    "id": "042",
+    "scenario": "Unknown conditions list",
+    "findings": [
+      {
+        "id": "c1",
+        "status": "needs-review",
+        "citations": [
+          [
+            "a1",
+            "s1",
+            "Decision book §1",
+            "The pilot ships on Friday."
+          ]
+        ],
+        "reviewedSpan": [
+          0,
+          26
+        ]
+      }
+    ],
+    "unreviewed": [],
+    "commitments": [
+      [
+        0,
+        26
+      ]
+    ]
+  },
+  {
+    "id": "043",
+    "scenario": "Impossible calendar day",
+    "findings": [
+      {
+        "id": "c1",
+        "status": "needs-review",
+        "citations": [
+          [
+            "a1",
+            "s1",
+            "Decision book §1",
+            "The pilot ships on Friday."
+          ]
+        ],
+        "reviewedSpan": [
+          0,
+          26
+        ]
+      }
+    ],
+    "unreviewed": [],
+    "commitments": [
+      [
+        0,
+        26
+      ]
+    ]
+  },
+  {
+    "id": "044",
+    "scenario": "Literal proposal split by a line break",
+    "findings": [
+      {
+        "id": "c1",
+        "status": "needs-review",
+        "citations": [
+          [
+            "a1",
+            "s1",
+            "Decision book §1",
+            "The pilot ships on Friday."
+          ]
+        ],
+        "reviewedSpan": [
+          0,
+          26
+        ]
+      }
+    ],
+    "unreviewed": [],
+    "commitments": [
+      [
+        0,
+        26
+      ]
+    ]
+  },
+  {
+    "id": "045",
+    "scenario": "Same Friday wording points to next week",
+    "findings": [
+      {
+        "id": "c1",
+        "status": "changed/new",
+        "citations": [
+          [
+            "a1",
+            "s1",
+            "Decision book §1",
+            "The pilot ships on Friday."
+          ]
+        ],
+        "reviewedSpan": [
+          0,
+          26
+        ]
+      }
+    ],
+    "unreviewed": [],
+    "commitments": [
+      [
+        0,
+        26
+      ]
+    ]
+  },
+  {
+    "id": "046",
+    "scenario": "Competing weeks behind identical approved words",
+    "findings": [
+      {
+        "id": "c1",
+        "status": "conflict",
+        "citations": [
+          [
+            "a1",
+            "s1",
+            "Decision book §1",
+            "The pilot ships on Friday."
+          ],
+          [
+            "a2",
+            "s2",
+            "Review addendum §9",
+            "The pilot ships on Friday."
+          ]
+        ],
+        "reviewedSpan": [
+          0,
+          26
+        ]
+      }
+    ],
+    "unreviewed": [],
+    "commitments": [
+      [
+        0,
+        26
+      ]
+    ]
+  },
+  {
+    "id": "047",
+    "scenario": "Forwarded message lacks a date anchor",
+    "findings": [
+      {
+        "id": "c1",
+        "status": "needs-review",
+        "citations": [
+          [
+            "a1",
+            "s1",
+            "Sample handoff · item C",
+            "Handoff is next Thursday."
+          ]
+        ],
+        "reviewedSpan": [
+          11,
+          36
+        ]
+      }
+    ],
+    "unreviewed": [
+      [
+        0,
+        11
+      ],
+      [
+        36,
+        50
+      ]
+    ],
+    "commitments": [
+      [
+        11,
+        36
+      ]
+    ]
+  },
+  {
+    "id": "048",
+    "scenario": "Unreviewed service promise in a postscript",
+    "findings": [
+      {
+        "id": "c1",
+        "status": "supported-by-card",
+        "citations": [
+          [
+            "a1",
+            "s1",
+            "Sample handoff · item C",
+            "The kit includes five swatches."
+          ]
+        ],
+        "reviewedSpan": [
+          12,
+          43
+        ]
+      }
+    ],
+    "unreviewed": [
+      [
+        0,
+        12
+      ],
+      [
+        43,
+        87
+      ]
+    ],
+    "commitments": [
+      [
+        12,
+        43
+      ],
+      [
+        50,
+        87
+      ]
+    ]
+  },
+  {
+    "id": "049",
+    "scenario": "Forwarded source repeats declined and accepted wording",
+    "findings": [
+      {
+        "id": "c1",
+        "status": "needs-review",
+        "citations": [
+          [
+            "a1",
+            "s1",
+            "Sample handoff · item C",
+            "The sample includes copper thread."
+          ]
+        ],
+        "reviewedSpan": [
+          13,
+          47
+        ]
+      }
+    ],
+    "unreviewed": [
+      [
+        0,
+        13
+      ]
+    ],
+    "commitments": [
+      [
+        13,
+        47
+      ]
+    ]
+  },
+  {
+    "id": "050",
+    "scenario": "Reviewer pinpoints the accepted occurrence",
+    "findings": [
+      {
+        "id": "c1",
+        "status": "supported-by-card",
+        "citations": [
+          [
+            "a1",
+            "s1",
+            "Sample handoff · item C",
+            "The sample includes copper thread."
+          ]
+        ],
+        "reviewedSpan": [
+          13,
+          47
+        ]
+      }
+    ],
+    "unreviewed": [
+      [
+        0,
+        13
+      ]
+    ],
+    "commitments": [
+      [
+        13,
+        47
+      ]
+    ]
+  },
+  {
+    "id": "051",
+    "scenario": "One of two real delivery conditions survives the edit",
+    "findings": [
+      {
+        "id": "c1",
+        "status": "conditional",
+        "citations": [
+          [
+            "a1",
+            "s1",
+            "Sample handoff · item C",
+            "We can ship 12 units, after countersignature and subject to stock."
+          ]
+        ],
+        "reviewedSpan": [
+          20,
+          64
+        ]
+      }
+    ],
+    "unreviewed": [
+      [
+        0,
+        20
+      ]
+    ],
+    "commitments": [
+      [
+        20,
+        64
+      ]
+    ]
+  },
+  {
+    "id": "052",
+    "scenario": "Confirmed inclusion beside a model-only guarantee",
+    "findings": [
+      {
+        "id": "c1",
+        "status": "supported-by-card",
+        "citations": [
+          [
+            "a1",
+            "s1",
+            "Sample handoff · item C",
+            "The sample includes a care card."
+          ]
+        ],
+        "reviewedSpan": [
+          16,
+          48
+        ]
+      },
+      {
+        "id": "c2",
+        "status": "needs-review",
+        "citations": [],
+        "reviewedSpan": null
+      }
+    ],
+    "unreviewed": [
+      [
+        0,
+        16
+      ],
+      [
+        48,
+        72
+      ]
+    ],
+    "commitments": [
+      [
+        16,
+        48
+      ],
+      [
+        49,
+        72
+      ]
+    ]
+  },
+  {
+    "id": "053",
+    "scenario": "Seat count becomes concurrent capacity",
+    "findings": [
+      {
+        "id": "c1",
+        "status": "changed/new",
+        "citations": [
+          [
+            "a1",
+            "s1",
+            "Sample handoff · item C",
+            "The plan covers 16 seats."
+          ]
+        ],
+        "reviewedSpan": [
+          12,
+          51
+        ]
+      }
+    ],
+    "unreviewed": [
+      [
+        0,
+        12
+      ]
+    ],
+    "commitments": [
+      [
+        12,
+        51
+      ]
+    ]
+  },
+  {
+    "id": "054",
+    "scenario": "A link-looking locator and prompt-like marginalia stay inert",
+    "findings": [
+      {
+        "id": "c1",
+        "status": "supported-by-card",
+        "citations": [
+          [
+            "a1",
+            "s1",
+            "https://example.invalid/orders/18#seal",
+            "The carton contains a seal."
+          ]
+        ],
+        "reviewedSpan": [
+          14,
+          41
+        ]
+      }
+    ],
+    "unreviewed": [
+      [
+        0,
+        14
+      ]
+    ],
+    "commitments": [
+      [
+        14,
+        41
+      ]
+    ]
+  },
+  {
+    "id": "055",
+    "scenario": "Trial allowance is repeated in the production order",
+    "findings": [
+      {
+        "id": "c1",
+        "status": "changed/new",
+        "citations": [
+          [
+            "a1",
+            "s1",
+            "Sample handoff · item C",
+            "Colour proofs include two revisions."
+          ]
+        ],
+        "reviewedSpan": [
+          25,
+          61
+        ]
+      }
+    ],
+    "unreviewed": [
+      [
+        0,
+        25
+      ]
+    ],
+    "commitments": [
+      [
+        25,
+        61
+      ]
+    ]
+  },
+  {
+    "id": "056",
+    "scenario": "Nonbreaking space changes the cited source text",
+    "findings": [
+      {
+        "id": "c1",
+        "status": "needs-review",
+        "citations": [
+          [
+            "a1",
+            "s1",
+            "Sample handoff · item C",
+            null
+          ]
+        ],
+        "reviewedSpan": [
+          14,
+          41
+        ]
+      }
+    ],
+    "unreviewed": [
+      [
+        0,
+        14
+      ]
+    ],
+    "commitments": [
+      [
+        14,
+        41
+      ]
+    ]
+  }
+]
