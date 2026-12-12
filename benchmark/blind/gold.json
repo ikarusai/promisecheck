@@ -1,0 +1,242 @@
+[
+  {
+    "id": "V01",
+    "claims": [
+      {
+        "anchor": "lectern light",
+        "type": "feature",
+        "support": true
+      }
+    ]
+  },
+  {
+    "id": "V02",
+    "claims": [
+      {
+        "anchor": "doors open",
+        "type": "date",
+        "support": false
+      }
+    ]
+  },
+  {
+    "id": "V03",
+    "claims": [
+      {
+        "anchor": "spare headset",
+        "type": "feature",
+        "support": false
+      }
+    ]
+  },
+  {
+    "id": "V04",
+    "claims": [
+      {
+        "anchor": "lectern light",
+        "type": "feature",
+        "support": false
+      },
+      {
+        "anchor": "confidence monitor",
+        "type": "feature",
+        "support": false
+      }
+    ]
+  },
+  {
+    "id": "V05",
+    "claims": []
+  },
+  {
+    "id": "V06",
+    "claims": [
+      {
+        "anchor": "two stagehands",
+        "type": "delivery",
+        "support": true
+      }
+    ]
+  },
+  {
+    "id": "V07",
+    "claims": [
+      {
+        "anchor": "Monday",
+        "type": "date",
+        "support": false
+      }
+    ]
+  },
+  {
+    "id": "V08",
+    "claims": [
+      {
+        "anchor": "extra usher",
+        "type": "delivery",
+        "support": false
+      }
+    ]
+  },
+  {
+    "id": "V09",
+    "claims": [
+      {
+        "anchor": "sound check",
+        "type": "date",
+        "support": false
+      },
+      {
+        "anchor": "radio cradle",
+        "type": "feature",
+        "support": false
+      }
+    ]
+  },
+  {
+    "id": "V10",
+    "claims": []
+  },
+  {
+    "id": "V11",
+    "claims": [
+      {
+        "anchor": "2027-04-12",
+        "type": "date",
+        "support": true
+      }
+    ]
+  },
+  {
+    "id": "V12",
+    "claims": [
+      {
+        "anchor": "Weekend support",
+        "type": "feature",
+        "support": false
+      },
+      {
+        "anchor": "morning after rehearsal",
+        "type": "date",
+        "support": false
+      }
+    ]
+  },
+  {
+    "id": "Q01",
+    "claims": [
+      {
+        "anchor": "CSV export",
+        "type": "feature",
+        "support": true
+      }
+    ]
+  },
+  {
+    "id": "Q02",
+    "claims": [
+      {
+        "anchor": "close of the billing cycle",
+        "type": "date",
+        "support": false
+      }
+    ]
+  },
+  {
+    "id": "Q03",
+    "claims": [
+      {
+        "anchor": "anomaly digest",
+        "type": "feature",
+        "support": false
+      }
+    ]
+  },
+  {
+    "id": "Q04",
+    "claims": [
+      {
+        "anchor": "cohort filters",
+        "type": "feature",
+        "support": false
+      },
+      {
+        "anchor": "audit logs",
+        "type": "feature",
+        "support": false
+      }
+    ]
+  },
+  {
+    "id": "Q05",
+    "claims": []
+  },
+  {
+    "id": "Q06",
+    "claims": [
+      {
+        "anchor": "three analyst sessions",
+        "type": "delivery",
+        "support": true
+      }
+    ]
+  },
+  {
+    "id": "Q07",
+    "claims": [
+      {
+        "anchor": "next renewal",
+        "type": "date",
+        "support": false
+      },
+      {
+        "anchor": "metric dictionary",
+        "type": "feature",
+        "support": false
+      }
+    ]
+  },
+  {
+    "id": "Q08",
+    "claims": []
+  },
+  {
+    "id": "Q09",
+    "claims": [
+      {
+        "anchor": "three business days",
+        "type": "date",
+        "support": false
+      }
+    ]
+  },
+  {
+    "id": "Q10",
+    "claims": [
+      {
+        "anchor": "row-level filters",
+        "type": "feature",
+        "support": false
+      },
+      {
+        "anchor": "analyst",
+        "type": "delivery",
+        "support": false
+      }
+    ]
+  },
+  {
+    "id": "Q11",
+    "claims": [
+      {
+        "anchor": "2027-04-16",
+        "type": "date",
+        "support": true
+      }
+    ]
+  },
+  {
+    "id": "Q12",
+    "claims": []
+  }
+]

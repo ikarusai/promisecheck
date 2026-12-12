@@ -1,0 +1,122 @@
+[
+  {
+    "id": "V01",
+    "domain": "venue",
+    "draft": "Your package includes a lectern light."
+  },
+  {
+    "id": "V02",
+    "domain": "venue",
+    "draft": "You'll have the revised cue sheet before doors open."
+  },
+  {
+    "id": "V03",
+    "domain": "venue",
+    "draft": "There’s a spare headset at your disposal, should the floor lead need it."
+  },
+  {
+    "id": "V04",
+    "domain": "venue",
+    "draft": "We'll include a lectern light and a confidence monitor."
+  },
+  {
+    "id": "V05",
+    "domain": "venue",
+    "draft": "The old quote said “Saturday”. That date was pulled. We haven’t set a replacement."
+  },
+  {
+    "id": "V06",
+    "domain": "venue",
+    "draft": "We will supply two stagehands."
+  },
+  {
+    "id": "V07",
+    "domain": "venue",
+    "draft": "Earlier proposal: “We guarantee Friday.” We can deliver the cue sheet Monday."
+  },
+  {
+    "id": "V08",
+    "domain": "venue",
+    "draft": "An extra usher is yours for the closing act."
+  },
+  {
+    "id": "V09",
+    "domain": "venue",
+    "draft": "The floor plan is due by the sound check, and we’ll throw in a radio cradle."
+  },
+  {
+    "id": "V10",
+    "domain": "venue",
+    "draft": "Which entrance should the technicians use for load-in?"
+  },
+  {
+    "id": "V11",
+    "domain": "venue",
+    "draft": "We will share the rigging plan on 2027-04-12."
+  },
+  {
+    "id": "V12",
+    "domain": "venue",
+    "draft": "Weekend support is included.\nYou'll have the cue sheet the morning after rehearsal."
+  },
+  {
+    "id": "Q01",
+    "domain": "analytics",
+    "draft": "Your dashboard includes CSV export."
+  },
+  {
+    "id": "Q02",
+    "domain": "analytics",
+    "draft": "You’ll have the attribution report by the close of the billing cycle."
+  },
+  {
+    "id": "Q03",
+    "domain": "analytics",
+    "draft": "Consider the anomaly digest part of the subscription from here on."
+  },
+  {
+    "id": "Q04",
+    "domain": "analytics",
+    "draft": "The rollout includes cohort filters and audit logs."
+  },
+  {
+    "id": "Q05",
+    "domain": "analytics",
+    "draft": "In the withdrawn memo, the author wrote “We guarantee Thursday.” No delivery date has been agreed."
+  },
+  {
+    "id": "Q06",
+    "domain": "analytics",
+    "draft": "We will provide three analyst sessions."
+  },
+  {
+    "id": "Q07",
+    "domain": "analytics",
+    "draft": "The revised dashboard is due by the next renewal. We'll throw in a metric dictionary."
+  },
+  {
+    "id": "Q08",
+    "domain": "analytics",
+    "draft": "There is no public API on this plan. Could you confirm whether SSO is needed?"
+  },
+  {
+    "id": "Q09",
+    "domain": "analytics",
+    "draft": "We’ll backfill the historical events within three business days."
+  },
+  {
+    "id": "Q10",
+    "domain": "analytics",
+    "draft": "The new plan includes row-level filters. You can count on an analyst in every review."
+  },
+  {
+    "id": "Q11",
+    "domain": "analytics",
+    "draft": "We will hand over the report on 2027-04-16."
+  },
+  {
+    "id": "Q12",
+    "domain": "analytics",
+    "draft": "The old slide had “CSV export is included.” We withdrew that offer and the plan has stayed the same."
+  }
+]
