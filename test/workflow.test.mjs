@@ -84,7 +84,7 @@ test("no-promise selection is bound to its sentence; correction and card changes
   assert.ok(!s.items.some((i) => i.decision === "confirmed"));
 });
 test("importing suggestions ignores declared reviews and rejects another draft or a fabricated span atomically", () => {
-  const s = setup("A spare roll is yours.");
+  const s = setup("A spare roll awaits you.");
   const c = { ...demo.candidates[1], text: "spare roll", start: 2, end: 12, value: "spare roll" };
   assert.equal(s.importSuggestions({ ...demo, draft: s.draft, candidates: [c] }), 1);
   assert.equal(s.items[0].decision, "pending");
@@ -200,4 +200,50 @@ test("a full suggestion file can be imported twice, including candidates with un
   session.setDecision(session.items[0], "confirmed");
   assert.equal(session.importSuggestions(input), 0);
   assert.equal(session.items[0].decision, "confirmed");
+});
+
+test("the six previous raw misses are now distinct, untrusted suggestions", () => {
+  const { card, scope } = load("benchmark/raw/card.json");
+  const drafts = load("benchmark/raw/drafts.json"),
+    gold = load("benchmark/raw/gold.json");
+  for (const [id, anchor] of Object.entries({
+    D14: "Embossing",
+    D15: "spare roll",
+    D18: "two review rounds",
+    D21: "first frost",
+    D24: "second reviewer",
+    D25: "dust jacket",
+  })) {
+    const draft = drafts.find((d) => d.id === id).draft;
+    const type = gold.find((g) => g.id === id).claims.find((c) => c.anchor === anchor).type;
+    const c = propose(draft, card, scope).find((c) => c.value === anchor && c.type === type);
+    assert.ok(c, id);
+    assert.equal(c.review, "suggested");
+    assert.equal(c.text, draft.slice(c.start, c.end));
+  }
+});
+test("100 percent reviewed text never verifies promise discovery in an export", () => {
+  const s = setup("An editor and a proof binder are yours.");
+  s.sections[0].items = [];
+  const { section, item } = s.selectClaim(0, s.draft.length);
+  s.saveSuggestion(section, item, { ...item.candidate, value: "editor" });
+  s.setDecision(item, "confirmed");
+  const e = s.exportReview();
+  assert.equal(e.report.coverage.unreviewed.length, 0);
+  assert.equal(e.report.coverage.promiseDiscovery, "unverified");
+  assert.equal(e.report.disposition, "human-review-required");
+  assert.match(e.report.coverage.meaning, /missed promise/);
+  assert.deepEqual(e.report, check(e.request));
+});
+
+test("a withdrawn quoted date leaves a following live commitment eligible", () => {
+  const value = propose(
+    "Old quote: “We guarantee Tuesday”, but we will ship Friday.",
+    demo.card,
+    demo.scope,
+  );
+  assert.deepEqual(
+    value.map((v) => v.value),
+    ["Friday"],
+  );
 });

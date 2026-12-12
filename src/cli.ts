@@ -41,6 +41,7 @@ function render(report: Report): string {
     "",
     `Review coverage  ${c.reviewedCandidates}/${c.suppliedCandidates} candidate spans, ${c.reviewedCodeUnits}/${c.totalCodeUnits} UTF-16 units.`,
   );
+  rows.push(c.meaning);
   for (const gap of c.unreviewed)
     rows.push(`  Unreviewed [${gap.start},${gap.end}) ${quote(gap.text)}`);
   for (const note of report.unknowns) rows.push(`  Unknown  ${quote(note)}`);

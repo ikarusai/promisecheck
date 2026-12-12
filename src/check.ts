@@ -181,6 +181,9 @@ function assess(
   );
 }
 
+export const coverageMeaning =
+  "Text coverage counts characters in confirmed claims. A reviewed span can still contain a missed promise.";
+
 export function check(input: unknown) {
   const serialized = JSON.stringify(input);
   if (!serialized || new TextEncoder().encode(serialized).length > MAX_BYTES)
@@ -268,6 +271,9 @@ export function check(input: unknown) {
     card: { id: card.id ?? null, revision: card.revision ?? null },
     findings,
     coverage: {
+      measure: "confirmed-claim-text",
+      promiseDiscovery: "unverified",
+      meaning: coverageMeaning,
       reviewedCandidates: reviewed.length,
       suppliedCandidates: candidates.length,
       suggestedCandidates: candidates.filter((c) => c.review === "suggested").length,

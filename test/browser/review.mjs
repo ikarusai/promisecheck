@@ -38,6 +38,10 @@ try {
       [start, end],
     );
   await page.goto(url);
+  assert.match(
+    await page.locator("#subtitle").textContent(),
+    /fully reviewed text can contain a missed promise/,
+  );
   await page.getByRole("button", { name: /Try sample/ }).click();
   assert.equal(await b("Confirm").count(), 2);
   await b("Confirm").first().click();
@@ -47,9 +51,9 @@ try {
     "Changed or new",
   ]);
   assert.match(await page.locator("#items").textContent(), /Targeting Friday, subject to QA/);
-  assert.equal(await page.locator("#sentence-count").textContent(), "1 to review");
+  assert.equal(await page.locator("#sentence-count").textContent(), "1 pending");
   await b("Reviewed, no promise in remaining text").click();
-  assert.equal(await page.locator("#sentence-count").textContent(), "0 to review");
+  assert.equal(await page.locator("#sentence-count").textContent(), "0 pending");
   await page.getByText("Exact coverage record", { exact: true }).click();
   assert.match(await page.locator("#raw-coverage").textContent(), /" and "/);
   if (process.env.PROMISECHECK_SCREENSHOT)
@@ -87,11 +91,20 @@ try {
   assert.equal(await draft.inputValue(), "The packet ships on 2027-03-12.");
   await b("Confirm").click();
   assert.equal(await page.locator("#items .status").textContent(), "Supported by card");
+  assert.match(await page.locator("#sentences").textContent(), /suggestions may have missed/);
+  const resultDownload = page.waitForEvent("download");
+  await b("Download review").click();
+  const reportFile = join(tmp, "synthetic-review.json");
+  await (await resultDownload).saveAs(reportFile);
+  const exported = JSON.parse(await readFile(reportFile, "utf8"));
+  assert.equal(exported.report.coverage.promiseDiscovery, "unverified");
+  assert.equal(exported.report.coverage.reviewedCodeUnits, exported.report.coverage.totalCodeUnits);
+  assert.equal(exported.report.disposition, "human-review-required");
   await draft.fill("Print proofs come in your kit.");
   await page.getByRole("button", { name: /^Suggestions/ }).click();
   await b("Confirm").click();
   assert.equal(await page.locator("#items .status").textContent(), "Needs review");
-  await draft.fill("A spare roll is yours.");
+  await draft.fill("A spare roll awaits you.");
   await choose(2, 12);
   await b("Add selected claim").click();
   await page.getByLabel("Subject on card or new subject").fill("spare-roll");
@@ -101,7 +114,7 @@ try {
   await draft.fill("Hello there.");
   await choose(0, 12);
   await b("Mark no promise").click();
-  assert.equal(await page.locator("#sentence-count").textContent(), "0 to review");
+  assert.equal(await page.locator("#sentence-count").textContent(), "0 pending");
   await page.setViewportSize({ width: 390, height: 844 });
   assert.ok(await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth));
   await b("Reviewer pilot").click();

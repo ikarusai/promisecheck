@@ -454,7 +454,7 @@ function renderQueue(report: Report) {
         !s.draft
           ? "Paste an update or open the synthetic sample."
           : tab === "pending"
-            ? "Read the uncovered sentences for any missed promise."
+            ? "Read the full draft for any missed promise."
             : tab === "confirmed"
               ? "Confirm a suggestion to see the evidence."
               : "Dismissed suggestions can be restored here.",
@@ -470,14 +470,14 @@ function renderCoverage(report: Report) {
   const todo = s.sections.filter(
     (sec) => remaining(sec).length || sec.items.some((i) => i.decision === "pending"),
   );
-  get("sentence-count").textContent = `${todo.length} to review`;
+  get("sentence-count").textContent = `${todo.length} pending`;
   if (!s.draft)
     list.append(node("div", "Unreviewed sentences will appear here.", "empty-light small"));
   if (s.draft && !todo.length)
     list.append(
       node(
         "div",
-        "No sentences awaiting review. Inspect the findings before using the draft.",
+        "The sentence queue is empty. Read the full draft for promises the suggestions may have missed.",
         "empty-light small",
       ),
     );
@@ -531,6 +531,7 @@ function renderCoverage(report: Report) {
       `${report.coverage.reviewedCandidates}/${report.coverage.suppliedCandidates} active candidates confirmed. ${report.coverage.suggestedCandidates} suggested.`,
     ),
   );
+  raw.append(node("p", report.coverage.meaning));
   for (const finding of report.findings) {
     const span = finding.reviewedSpan;
     if (span)
@@ -564,6 +565,7 @@ function refresh() {
   show("queue", assisted);
   show("coverage", assisted);
   show("record-panel", !!pilotSession);
+  show("download-review", !pilotSession && !!s.draft);
   show("add-selection", assisted);
   show("mark-selection", assisted);
   show("import-proposals", !pilotSession);
@@ -573,7 +575,7 @@ function refresh() {
   get("title").textContent = pilotPage ? "Reviewer pilot" : "Draft review";
   get("subtitle").textContent = pilotPage
     ? "Compare your usual review with a review using PromiseCheck."
-    : "Check the promises in your draft against a reviewed approval card.";
+    : "Check confirmed promises against your approval card. Even fully reviewed text can contain a missed promise.";
   if (textarea.value !== s.draft) textarea.value = s.draft;
   textarea.readOnly = !!pilotSession;
   get("draft-mode").textContent = pilotSession
@@ -650,6 +652,8 @@ get("new-draft").onclick = () => {
   );
   dialog("Start a new draft", wrap);
 };
+get("download-review").onclick = () =>
+  guard(() => download("promisecheck-review.json", current().exportReview()));
 get("load-card").onclick = () => get<HTMLInputElement>("card-file").click();
 get("import-proposals").onclick = () => get<HTMLInputElement>("proposal-file").click();
 for (const id of ["card-file", "proposal-file"]) {

@@ -4,7 +4,7 @@ import type { Range } from "./spans.js";
 import { sentences, suggestSentence } from "./propose.js";
 import type { Card, Sentence } from "./propose.js";
 import { requestSchema, MAX_BYTES } from "./schema.js";
-import type { Candidate, Scope } from "./schema.js";
+import type { Candidate, Scope, Request } from "./schema.js";
 
 export type Item = { candidate: Candidate; decision: "pending" | "confirmed" | "dismissed" };
 export type Section = Sentence & { items: Item[]; noPromise: Range[] };
@@ -151,8 +151,8 @@ export class ReviewSession {
   get items() {
     return this.sections.flatMap((s) => s.items);
   }
-  report() {
-    return check({
+  request(): Request {
+    return {
       schemaVersion: 1,
       draft: this.draft,
       asOf: this.asOf,
@@ -164,7 +164,22 @@ export class ReviewSession {
           ...i.candidate,
           review: i.decision === "confirmed" ? "reviewed" : "suggested",
         })),
-    });
+    };
+  }
+  report() {
+    return check(this.request());
+  }
+  exportReview() {
+    const request = this.request();
+    return {
+      format: "promisecheck-review-v1",
+      report: check(request),
+      request,
+      reviewedNoPromise: this.sections.flatMap((s) =>
+        s.noPromise.map((r) => ({ ...r, text: this.draft.slice(r.start, r.end) })),
+      ),
+      dismissed: this.items.filter((i) => i.decision === "dismissed").map((i) => i.candidate),
+    };
   }
   setDecision(item: Item, decision: Item["decision"]) {
     if (decision === "confirmed" && !literal(this.draft, item.candidate))

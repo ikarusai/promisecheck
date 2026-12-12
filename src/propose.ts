@@ -28,7 +28,7 @@ const patterns: [Kind, RegExp][] = [
   ],
   [
     "delivery",
-    /\b(?:\d+(?:\.\d+)?|one|two|three|four|five|six|ten|twelve)\s+(?:business\s+|working\s+)?(?:days?|hours?|weeks?|copies|sets?|units?|seats?|sessions?|rounds?|revisions?|swatches|samples?|metres?|pages?)\b/giu,
+    /\b(?:\d+(?:\.\d+)?|one|two|three|four|five|six|ten|twelve)\s+(?:(?:business|working|review|training|design|editing|coaching)\s+)?(?:days?|hours?|weeks?|copies|sets?|units?|seats?|sessions?|rounds?|revisions?|swatches|samples?|metres?|pages?)\b/giu,
   ],
   [
     "feature",
@@ -61,6 +61,27 @@ function strength(text: string): Candidate["force"] {
   return "ambiguous";
 }
 export function suggestSentence(sentence: Sentence, card: Card, scope: Scope): Candidate[] {
+  const quotedHistory =
+    /\b(?:old|previous|last [\p{L}’'-]+|earlier|rejected)\s+(?:draft|quote|transcript|wording|proposal)\s*:\s*(?:“[^”]*(?:”|$)|"[^"]*(?:"|$))/giu;
+  const portions: Candidate[] = [];
+  let cursor = 0;
+  const append = (left: number, right: number) => {
+    const raw = sentence.text.slice(left, right);
+    const fragment = raw.replace(/^[\s,;:—]+(?:but\s+|instead\s+)?/iu, "").trimEnd();
+    if (!fragment) return;
+    const start = sentence.start + left + raw.indexOf(fragment);
+    portions.push(
+      ...suggestFragment({ text: fragment, start, end: start + fragment.length }, card, scope),
+    );
+  };
+  for (const match of sentence.text.matchAll(quotedHistory)) {
+    append(cursor, match.index);
+    cursor = match.index + match[0].length;
+  }
+  append(cursor, sentence.text.length);
+  return portions;
+}
+function suggestFragment(sentence: Sentence, card: Card, scope: Scope): Candidate[] {
   const text = sentence.text;
   if (
     text.length > 8192 ||
@@ -88,22 +109,44 @@ export function suggestSentence(sentence: Sentence, card: Card, scope: Scope): C
       );
   }
   for (const [type, pattern] of patterns) collect(type, pattern);
-  if (!anchors.length) {
-    // Keep a literal object even when its name is absent from the card or vocabulary.
-    const object =
-      /\b(?:includes?|comes with|will (?:provide|send|deliver|ship))\s+([^.!?;\n]{2,100})/iu.exec(
-        text,
-      )?.[1] ?? /^(.{2,90}?)\s+(?:is|are)\s+included\b/iu.exec(text)?.[1];
-    if (object?.trim()) {
-      const value = object.trim();
-      const start = text.indexOf(value);
-      anchors.push({
-        start,
-        end: start + value.length,
-        value,
-        type: /\b(?:send|deliver|ship)\b/i.test(text) ? "delivery" : "feature",
-      });
+  // These frames locate the noun that is being offered, including names absent from the card.
+  // A literal card value or specific quantity already inside the phrase takes priority.
+  function phrase(type: Kind, expression: RegExp) {
+    for (const m of text.matchAll(expression)) {
+      const captured = m[1];
+      if (!captured || m.index === undefined) continue;
+      const base = m.index + m[0].indexOf(captured);
+      for (const part of captured.matchAll(/[^,]+?(?=\s+and\s+|\s+plus\s+|,|$)/giu)) {
+        const value = part[0].replace(/^\s*(?:(?:and|plus)\s+)?(?:(?:a|an|the)\s+)?/iu, "").trim();
+        if (!value || value.length > 100 || anchors.length >= 512) continue;
+        const start = base + part.index + part[0].lastIndexOf(value),
+          end = start + value.length;
+        if (!anchors.some((a) => a.start < end && a.end > start))
+          anchors.push({ type, value, start, end });
+      }
     }
+  }
+  phrase("feature", /^(?:an? |the )?([\p{L}][\p{L} '-]{0,70}?)\s+comes? with (?:every|each)\b/giu);
+  phrase(
+    "delivery",
+    /\bcount on\s+(.{2,90}?)(?=\s+(?:in every|in each|with each|for the|by)\b|[.!?;,]|$)/giu,
+  );
+  phrase("delivery", /^(?:an? |the )?([\p{L}][\p{L} '-]{1,70}?)\s+(?:is|are) yours\b/giu);
+  phrase(
+    "feature",
+    /\b(?:throw in|include at no charge)\s+(.{2,90}?)(?=\s+(?:at no charge|with each)\b|[.!?;,]|$)/giu,
+  );
+  phrase(
+    "date",
+    /\b(?:pencill?ed in for|scheduled for|due by|no later than|ahead of|by the end of)\s+(?:the )?(.{2,70}?)(?=\s+(?:if|provided|subject to|and we)\b|[.!?;,]|$)/giu,
+  );
+  if (!anchors.length) {
+    const type = /\b(?:send|deliver|ship)\b/i.test(text) ? "delivery" : "feature";
+    phrase(
+      type,
+      /\b(?:includes?|comes with|will (?:provide|send|deliver|ship))\s+([^.!?;\n]{2,100})/giu,
+    );
+    if (!anchors.length) phrase("feature", /^(.{2,90}?)\s+(?:is|are)\s+included\b/giu);
   }
   // Prefer the longest literal at one position and same-scope card vocabulary on ties.
   anchors.sort((a, b) => a.start - b.start || b.end - a.end || Number(!!b.row) - Number(!!a.row));
